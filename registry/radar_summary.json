@@ -1,0 +1,98 @@
+{
+  "generated_at": "2026-12-22T22:51:50.176371+00:00",
+  "total_repos": 200,
+  "contributed_repos": 37,
+  "verified_branches": 45,
+  "queued_repos": 163,
+  "total_stars": 4810764,
+  "domains": [
+    {
+      "domain": "agents_mcp",
+      "label": "Coding Agents, Orchestration & MCP Infrastructure",
+      "total": 25,
+      "contributed": 0,
+      "queued": 25,
+      "branches": 0,
+      "total_stars": 1639650,
+      "top_repo": "anomalyco/opencode",
+      "top_stars": 235356
+    },
+    {
+      "domain": "eval_systems",
+      "label": "Evaluation, Benchmarking, Observability & Cluster Systems",
+      "total": 25,
+      "contributed": 0,
+      "queued": 25,
+      "branches": 0,
+      "total_stars": 381941,
+      "top_repo": "prometheus/prometheus",
+      "top_stars": 68529
+    },
+    {
+      "domain": "frontier_architectures",
+      "label": "Frontier Models, SSMs, Linear Attention & Diffusion",
+      "total": 25,
+      "contributed": 1,
+      "queued": 24,
+      "branches": 1,
+      "total_stars": 660239,
+      "top_repo": "huggingface/transformers",
+      "top_stars": 170164
+    },
+    {
+      "domain": "inference_serving",
+      "label": "LLM Inference & Serving Engines",
+      "total": 25,
+      "contributed": 8,
+      "queued": 17,
+      "branches": 14,
+      "total_stars": 775739,
+      "top_repo": "ollama/ollama",
+      "top_stars": 191083
+    },
+    {
+      "domain": "jepa_world_models",
+      "label": "JEPA, World Models & Embodied Control",
+      "total": 25,
+      "contributed": 4,
+      "queued": 21,
+      "branches": 4,
+      "total_stars": 267640,
+      "top_repo": "Genesis-Embodied-AI/genesis-world",
+      "top_stars": 30510
+    },
+    {
+      "domain": "kernels_quant",
+      "label": "GPU Kernels, Compilers & Quantization",
+      "total": 25,
+      "contributed": 4,
+      "queued": 21,
+      "branches": 6,
+      "total_stars": 283592,
+      "top_repo": "unslothai/unsloth",
+      "top_stars": 84959
+    },
+    {
+      "domain": "rlvr_post_training",
+      "label": "Post-Training, RLVR, Reasoning & Distributed Training",
+      "total": 25,
+      "contributed": 1,
+      "queued": 24,
+      "branches": 1,
+      "total_stars": 379721,
+      "top_repo": "hiyouga/LlamaFactory",
+      "top_stars": 76673
+    },
+    {
+      "domain": "spec_edge_mlx",
+      "label": "Speculative Decoding, Long-Context & Edge/On-Device",
+      "total": 25,
+      "contributed": 19,
+      "queued": 6,
+      "branches": 19,
+      "total_stars": 422242,
+      "top_repo": "Niko1221/Strata",
+      "top_stars": 67872
+    }
+  ]
+}

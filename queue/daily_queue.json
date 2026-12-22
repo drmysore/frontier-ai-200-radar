@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-23",
+  "batch_size": 8,
+  "remaining_queued": 163,
+  "contributed_repos": 37,
+  "verified_branches": 45,
+  "targets": [
+    {
+      "full_name": "anomalyco/opencode",
+      "domain": "agents_mcp",
+      "domain_label": "Coding Agents, Orchestration & MCP Infrastructure",
+      "stars": 235356,
+      "language": "Rust",
+      "momentum_score": 100.0,
+      "default_branch": "dev",
+      "html_url": "https://github.com/anomalyco/opencode"
+    },
+    {
+      "full_name": "ollama/ollama",
+      "domain": "inference_serving",
+      "domain_label": "LLM Inference & Serving Engines",
+      "stars": 191083,
+      "language": "Go",
+      "momentum_score": 100.0,
+      "default_branch": "main",
+      "html_url": "https://github.com/ollama/ollama"
+    },
+    {
+      "full_name": "huggingface/transformers",
+      "domain": "frontier_architectures",
+      "domain_label": "Frontier Models, SSMs, Linear Attention & Diffusion",
+      "stars": 170164,
+      "language": "Python",
+      "momentum_score": 97.94,
+      "default_branch": "main",
+      "html_url": "https://github.com/huggingface/transformers"
+    },
+    {
+      "full_name": "ray-project/ray",
+      "domain": "eval_systems",
+      "domain_label": "Evaluation, Benchmarking, Observability & Cluster Systems",
+      "stars": 44619,
+      "language": "Python",
+      "momentum_score": 97.17,
+      "default_branch": "master",
+      "html_url": "https://github.com/ray-project/ray"
+    },
+    {
+      "full_name": "unslothai/unsloth",
+      "domain": "kernels_quant",
+      "domain_label": "GPU Kernels, Compilers & Quantization",
+      "stars": 84959,
+      "language": "Python",
+      "momentum_score": 97.14,
+      "default_branch": "main",
+      "html_url": "https://github.com/unslothai/unsloth"
+    },
+    {
+      "full_name": "hiyouga/LlamaFactory",
+      "domain": "rlvr_post_training",
+      "domain_label": "Post-Training, RLVR, Reasoning & Distributed Training",
+      "stars": 76673,
+      "language": "Python",
+      "momentum_score": 96.83,
+      "default_branch": "main",
+      "html_url": "https://github.com/hiyouga/LlamaFactory"
+    },
+    {
+      "full_name": "huggingface/lerobot",
+      "domain": "jepa_world_models",
+      "domain_label": "JEPA, World Models & Embodied Control",
+      "stars": 29640,
+      "language": "Python",
+      "momentum_score": 93.38,
+      "default_branch": "main",
+      "html_url": "https://github.com/huggingface/lerobot"
+    },
+    {
+      "full_name": "mozilla-ai/llamafile",
+      "domain": "spec_edge_mlx",
+      "domain_label": "Speculative Decoding, Long-Context & Edge/On-Device",
+      "stars": 26953,
+      "language": "C++",
+      "momentum_score": 89.23,
+      "default_branch": "main",
+      "html_url": "https://github.com/mozilla-ai/llamafile"
+    }
+  ]
+}
