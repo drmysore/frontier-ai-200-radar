@@ -1,9 +1,9 @@
 {
   "date": "2026-12-23",
-  "batch_size": 8,
-  "remaining_queued": 163,
-  "contributed_repos": 37,
-  "verified_branches": 45,
+  "batch_size": 10,
+  "remaining_queued": 153,
+  "contributed_repos": 47,
+  "verified_branches": 55,
   "targets": [
     {
       "full_name": "anomalyco/opencode",
@@ -84,6 +84,26 @@
       "momentum_score": 89.23,
       "default_branch": "main",
       "html_url": "https://github.com/mozilla-ai/llamafile"
+    },
+    {
+      "full_name": "openai/codex",
+      "domain": "agents_mcp",
+      "domain_label": "Coding Agents, Orchestration & MCP Infrastructure",
+      "stars": 139663,
+      "language": "Rust",
+      "momentum_score": 99.95,
+      "default_branch": "main",
+      "html_url": "https://github.com/openai/codex"
+    },
+    {
+      "full_name": "BerriAI/litellm",
+      "domain": "inference_serving",
+      "domain_label": "LLM Inference & Serving Engines",
+      "stars": 65539,
+      "language": "Python",
+      "momentum_score": 98.53,
+      "default_branch": "main",
+      "html_url": "https://github.com/BerriAI/litellm"
     }
   ]
 }

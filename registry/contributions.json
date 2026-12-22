@@ -807,5 +807,176 @@
     ],
     "issue": "",
     "body": ""
+  },
+  {
+    "upstream": "Farama-Foundation/Gymnasium",
+    "fork": "drmysore/Gymnasium",
+    "base": "main",
+    "branch": "fix/filter-observation-tuple-index-validation",
+    "title": "Fix FilterObservation Tuple index bounds and duplicate validation",
+    "domain": "jepa_world_models",
+    "wave": "day1-wave6",
+    "date": "2026-12-22",
+    "verification": "20/20 pytest passed on CPU + ruff check/format clean",
+    "files_changed": [
+      "gymnasium/wrappers/transform_observation.py",
+      "tests/wrappers/test_filter_observation.py"
+    ],
+    "issue": "",
+    "body": ""
+  },
+  {
+    "upstream": "nicklashansen/tdmpc2",
+    "fork": "drmysore/tdmpc2",
+    "base": "main",
+    "branch": "fix/two-hot-upper-boundary",
+    "title": "Clamp two_hot bin positions to prevent upper-boundary wrap-around",
+    "domain": "jepa_world_models",
+    "wave": "day1-wave6",
+    "date": "2026-12-22",
+    "verification": "13/13 pytest passed on CPU (9 failed before fix)",
+    "files_changed": [
+      "tdmpc2/common/math.py",
+      "tests/test_two_hot_boundary.py"
+    ],
+    "issue": "",
+    "body": ""
+  },
+  {
+    "upstream": "tile-ai/tilelang",
+    "fork": "drmysore/tilelang",
+    "base": "main",
+    "branch": "fix/general-compress-bitmask",
+    "title": "[BugFix][Quantize] Mask elements to source_bits in general_compress",
+    "domain": "kernels_quant",
+    "wave": "day1-wave6",
+    "date": "2026-12-22",
+    "verification": "28/28 pytest passed on CPU (20 failed before fix)",
+    "files_changed": [
+      "examples/dequantize_gemm/quantize/utils.py",
+      "testing/python/quantize/test_general_compress.py"
+    ],
+    "issue": "",
+    "body": ""
+  },
+  {
+    "upstream": "Dao-AILab/flash-attention",
+    "fork": "drmysore/flash-attention",
+    "base": "main",
+    "branch": "fix/bwd-pack-gqa-empty-shape",
+    "title": "[CuTe] Guard bwd_pack_gqa_heuristic against empty batch or sequence lengths",
+    "domain": "kernels_quant",
+    "wave": "day1-wave6",
+    "date": "2026-12-22",
+    "verification": "166/166 + 78/78 pytest passed on CPU (7 new empty-shape cases)",
+    "files_changed": [
+      "flash_attn/cute/config.py",
+      "tests/cute/test_bwd_config.py"
+    ],
+    "issue": "",
+    "body": ""
+  },
+  {
+    "upstream": "lucidrains/titans-pytorch",
+    "fork": "drmysore/titans-pytorch",
+    "base": "main",
+    "branch": "fix/cached-causal-mask-implicit-nested-attn",
+    "title": "fix: align causal mask to bottom-right for cached attention in ImplicitMLPAttention and NestedAttention",
+    "domain": "frontier_architectures",
+    "wave": "day1-wave6",
+    "date": "2026-12-22",
+    "verification": "6/6 float64 equivalence (atol=1e-10) + 296/296 targeted pytest passed on CPU",
+    "files_changed": [
+      "titans_pytorch/implicit_mlp_attention.py",
+      "titans_pytorch/nested_attention.py",
+      "tests/test_titans.py"
+    ],
+    "issue": "",
+    "body": ""
+  },
+  {
+    "upstream": "google-deepmind/gemma",
+    "fork": "drmysore/gemma",
+    "base": "main",
+    "branch": "fix/validate-lora-einsum-weights-shape",
+    "title": "Validate weights_shape length and repeated subscripts in get_lora_einsum_str_and_shapes",
+    "domain": "frontier_architectures",
+    "wave": "day1-wave6",
+    "date": "2026-12-22",
+    "verification": "3/3 pytest passed on CPU",
+    "files_changed": [
+      "gemma/peft/_einsum_utils.py",
+      "gemma/peft/_einsum_utils_test.py"
+    ],
+    "issue": "",
+    "body": ""
+  },
+  {
+    "upstream": "huggingface/trl",
+    "fork": "drmysore/trl",
+    "base": "main",
+    "branch": "fix/chunked-logprob-centered-entropy",
+    "title": "Fix common-logit-shift cancellation in ChunkedLogProbFunction entropy and backward",
+    "domain": "rlvr_post_training",
+    "wave": "day1-wave6",
+    "date": "2026-12-22",
+    "verification": "17/17 CPU verification harness passed (fixed 5.545 bias.grad error at 1e8)",
+    "files_changed": [
+      "trl/kernels/chunked_logprob.py",
+      "tests/test_kernels.py"
+    ],
+    "issue": "",
+    "body": ""
+  },
+  {
+    "upstream": "modelcontextprotocol/python-sdk",
+    "fork": "drmysore/python-sdk",
+    "base": "main",
+    "branch": "fix/model-preferences-priority-bounds",
+    "title": "Bound ModelPreferences priority fields to [0.0, 1.0]",
+    "domain": "agents_mcp",
+    "wave": "day1-wave6",
+    "date": "2026-12-22",
+    "verification": "494/494 pytest passed on CPU",
+    "files_changed": [
+      "src/mcp-types/mcp_types/_types.py",
+      "tests/types/test_model_preferences.py"
+    ],
+    "issue": "",
+    "body": ""
+  },
+  {
+    "upstream": "EleutherAI/lm-evaluation-harness",
+    "fork": "drmysore/lm-evaluation-harness",
+    "base": "main",
+    "branch": "fix/multichoice-regex-strip-and-empty-choice",
+    "title": "fix(filters): strip choices after normalization and skip empty branches in MultiChoiceRegexFilter",
+    "domain": "eval_systems",
+    "wave": "day1-wave6",
+    "date": "2026-12-22",
+    "verification": "12/12 pytest passed on CPU (4 failed before fix)",
+    "files_changed": [
+      "lm_eval/filters/extraction.py",
+      "tests/test_filters.py"
+    ],
+    "issue": "",
+    "body": ""
+  },
+  {
+    "upstream": "ml-explore/mlx-lm",
+    "fork": "drmysore/mlx-lm",
+    "base": "main",
+    "branch": "fix/bpe-detokenizer-nul-and-finalize",
+    "title": "Fix NUL byte decoding and finalize() KeyError in BPEStreamingDetokenizer",
+    "domain": "spec_edge_mlx",
+    "wave": "day1-wave6",
+    "date": "2026-12-22",
+    "verification": "6/6 tests + 255 subtests passed on CPU",
+    "files_changed": [
+      "mlx_lm/tokenizer_utils.py",
+      "tests/test_bpe_detokenizer.py"
+    ],
+    "issue": "",
+    "body": ""
   }
 ]

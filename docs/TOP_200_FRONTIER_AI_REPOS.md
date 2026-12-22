@@ -2,21 +2,21 @@
 
 - **Updated:** `2026-12-22`
 - **Tracked Repositories:** **200** (across **8** Frontier AI domains)
-- **Contributed Repositories:** **37 / 200** (**45** verified DCO-signed PR branches)
+- **Contributed Repositories:** **47 / 200** (**55** verified DCO-signed PR branches)
 - **Combined GitHub Stars:** `4,810,764`
 
 ## Domain Coverage Matrix
 
 | Domain | Tracked | Contributed | Verified Branches | Combined Stars | Flagship Repo |
 |---|---:|---:|---:|---:|---|
-| **Coding Agents, Orchestration & MCP Infrastructure** | 25 | 0 | 0 | 1,639,650 | `anomalyco/opencode` |
-| **Evaluation, Benchmarking, Observability & Cluster Systems** | 25 | 0 | 0 | 381,941 | `prometheus/prometheus` |
-| **Frontier Models, SSMs, Linear Attention & Diffusion** | 25 | 1 | 1 | 660,239 | `huggingface/transformers` |
+| **Coding Agents, Orchestration & MCP Infrastructure** | 25 | 1 | 1 | 1,639,650 | `anomalyco/opencode` |
+| **Evaluation, Benchmarking, Observability & Cluster Systems** | 25 | 1 | 1 | 381,941 | `prometheus/prometheus` |
+| **Frontier Models, SSMs, Linear Attention & Diffusion** | 25 | 3 | 3 | 660,239 | `huggingface/transformers` |
 | **LLM Inference & Serving Engines** | 25 | 8 | 14 | 775,739 | `ollama/ollama` |
-| **JEPA, World Models & Embodied Control** | 25 | 4 | 4 | 267,640 | `Genesis-Embodied-AI/genesis-world` |
-| **GPU Kernels, Compilers & Quantization** | 25 | 4 | 6 | 283,592 | `unslothai/unsloth` |
-| **Post-Training, RLVR, Reasoning & Distributed Training** | 25 | 1 | 1 | 379,721 | `hiyouga/LlamaFactory` |
-| **Speculative Decoding, Long-Context & Edge/On-Device** | 25 | 19 | 19 | 422,242 | `Niko1221/Strata` |
+| **JEPA, World Models & Embodied Control** | 25 | 6 | 6 | 267,640 | `Genesis-Embodied-AI/genesis-world` |
+| **GPU Kernels, Compilers & Quantization** | 25 | 6 | 8 | 283,592 | `unslothai/unsloth` |
+| **Post-Training, RLVR, Reasoning & Distributed Training** | 25 | 2 | 2 | 379,721 | `hiyouga/LlamaFactory` |
+| **Speculative Decoding, Long-Context & Edge/On-Device** | 25 | 20 | 20 | 422,242 | `Niko1221/Strata` |
 
 ## Coding Agents, Orchestration & MCP Infrastructure (25 Repos)
 
@@ -38,7 +38,7 @@
 | 14 | [google/adk-python](https://github.com/google/adk-python) | 22,796 | Python | 91.8 | ⏳ Queued | — |
 | 15 | [mem0ai/mem0](https://github.com/mem0ai/mem0) | 70,844 | Python | 90.8 | ⏳ Queued | — |
 | 16 | [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) | 13,959 | TypeScript | 90.3 | ⏳ Queued | — |
-| 17 | [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) | 25,222 | Python | 88.5 | ⏳ Queued | — |
+| 17 | [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) | 25,222 | Python | 88.5 | ✅ Contributed | `fix/model-preferences-priority-bounds` |
 | 18 | [SWE-agent/SWE-agent](https://github.com/SWE-agent/SWE-agent) | 21,021 | Python | 88.3 | ⏳ Queued | — |
 | 19 | [e2b-dev/E2B](https://github.com/e2b-dev/E2B) | 15,335 | Python | 87.6 | ⏳ Queued | — |
 | 20 | [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | 93,093 | TypeScript | 87.5 | ⏳ Queued | — |
@@ -58,7 +58,7 @@
 | 4 | [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | 28,743 | TypeScript | 93.7 | ⏳ Queued | — |
 | 5 | [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix) | 12,766 | Python | 91.0 | ⏳ Queued | — |
 | 6 | [confident-ai/deepeval](https://github.com/confident-ai/deepeval) | 20,406 | Python | 90.9 | ⏳ Queued | — |
-| 7 | [EleutherAI/lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness) | 14,729 | Python | 90.5 | ⏳ Queued | — |
+| 7 | [EleutherAI/lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness) | 14,729 | Python | 90.5 | ✅ Contributed | `fix/multichoice-regex-strip-and-empty-choice` |
 | 8 | [skypilot-org/skypilot](https://github.com/skypilot-org/skypilot) | 11,004 | Python | 88.9 | ⏳ Queued | — |
 | 9 | [google/benchmark](https://github.com/google/benchmark) | 10,583 | C++ | 86.5 | ⏳ Queued | — |
 | 10 | [open-compass/opencompass](https://github.com/open-compass/opencompass) | 7,712 | Python | 86.4 | ⏳ Queued | — |
@@ -85,9 +85,9 @@
 | 1 | [huggingface/transformers](https://github.com/huggingface/transformers) | 170,164 | Python | 97.9 | ⏳ Queued | — |
 | 2 | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 35,178 | Python | 94.8 | ⏳ Queued | — |
 | 3 | [fla-org/flash-linear-attention](https://github.com/fla-org/flash-linear-attention) | 6,167 | Python | 85.2 | ✅ Contributed | `fix/kda-naive-chunk-strong-decay-overflow` |
-| 4 | [google-deepmind/gemma](https://github.com/google-deepmind/gemma) | 5,966 | Python | 84.9 | ⏳ Queued | — |
+| 4 | [google-deepmind/gemma](https://github.com/google-deepmind/gemma) | 5,966 | Python | 84.9 | ✅ Contributed | `fix/validate-lora-einsum-weights-shape` |
 | 5 | [lucidrains/x-transformers](https://github.com/lucidrains/x-transformers) | 5,970 | Python | 83.9 | ⏳ Queued | — |
-| 6 | [lucidrains/titans-pytorch](https://github.com/lucidrains/titans-pytorch) | 2,019 | Python | 78.1 | ⏳ Queued | — |
+| 6 | [lucidrains/titans-pytorch](https://github.com/lucidrains/titans-pytorch) | 2,019 | Python | 78.1 | ✅ Contributed | `fix/cached-causal-mask-implicit-nested-attn` |
 | 7 | [state-spaces/mamba](https://github.com/state-spaces/mamba) | 19,063 | Python | 62.9 | ⏳ Queued | — |
 | 8 | [BlinkDL/RWKV-LM](https://github.com/BlinkDL/RWKV-LM) | 14,817 | Python | 57.9 | ⏳ Queued | — |
 | 9 | [deepseek-ai/DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3) | 105,054 | Python | 50.9 | ⏳ Queued | — |
@@ -145,7 +145,7 @@
 | 1 | [huggingface/lerobot](https://github.com/huggingface/lerobot) | 29,640 | Python | 93.4 | ⏳ Queued | — |
 | 2 | [google-deepmind/mujoco](https://github.com/google-deepmind/mujoco) | 19,178 | C++ | 90.5 | ⏳ Queued | — |
 | 3 | [Genesis-Embodied-AI/genesis-world](https://github.com/Genesis-Embodied-AI/genesis-world) | 30,510 | Python | 89.5 | ⏳ Queued | — |
-| 4 | [Farama-Foundation/Gymnasium](https://github.com/Farama-Foundation/Gymnasium) | 12,938 | Python | 86.6 | ⏳ Queued | — |
+| 4 | [Farama-Foundation/Gymnasium](https://github.com/Farama-Foundation/Gymnasium) | 12,938 | Python | 86.6 | ✅ Contributed | `fix/filter-observation-tuple-index-validation` |
 | 5 | [isaac-sim/IsaacLab](https://github.com/isaac-sim/IsaacLab) | 8,936 | Python | 86.2 | ⏳ Queued | — |
 | 6 | [NVIDIA/cosmos](https://github.com/NVIDIA/cosmos) | 12,688 | Python | 83.5 | ⏳ Queued | — |
 | 7 | [facebookresearch/dinov2](https://github.com/facebookresearch/dinov2) | 13,656 | Jupyter Notebook | 81.8 | ⏳ Queued | — |
@@ -160,7 +160,7 @@
 | 16 | [danijar/dreamerv3](https://github.com/danijar/dreamerv3) | 4,081 | Python | 44.8 | ⏳ Queued | — |
 | 17 | [facebookresearch/vggt](https://github.com/facebookresearch/vggt) | 14,819 | Python | 44.1 | ⏳ Queued | — |
 | 18 | [zai-org/CogVideo](https://github.com/zai-org/CogVideo) | 13,421 | Python | 41.8 | ⏳ Queued | — |
-| 19 | [nicklashansen/tdmpc2](https://github.com/nicklashansen/tdmpc2) | 1,024 | Python | 40.4 | ⏳ Queued | — |
+| 19 | [nicklashansen/tdmpc2](https://github.com/nicklashansen/tdmpc2) | 1,024 | Python | 40.4 | ✅ Contributed | `fix/two-hot-upper-boundary` |
 | 20 | [openvla/openvla](https://github.com/openvla/openvla) | 7,437 | Python | 39.8 | ⏳ Queued | — |
 | 21 | [lucas-maes/le-wm](https://github.com/lucas-maes/le-wm) | 4,731 | Python | 37.3 | ✅ Contributed | `fix/sigreg-dtype-and-stability` |
 | 22 | [facebookresearch/jepa](https://github.com/facebookresearch/jepa) | 4,329 | Python | 36.7 | ⏳ Queued | — |
@@ -178,8 +178,8 @@
 | 4 | [deepseek-ai/FlashMLA](https://github.com/deepseek-ai/FlashMLA) | 13,382 | C++ | 70.6 | ✅ Contributed | `fix/issue-260-ascend-3510-dcci` |
 | 5 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 84,959 | Python | 97.1 | ⏳ Queued | — |
 | 6 | [jax-ml/jax](https://github.com/jax-ml/jax) | 36,822 | Python | 95.9 | ⏳ Queued | — |
-| 7 | [Dao-AILab/flash-attention](https://github.com/Dao-AILab/flash-attention) | 25,472 | Python | 93.3 | ⏳ Queued | — |
-| 8 | [tile-ai/tilelang](https://github.com/tile-ai/tilelang) | 9,162 | Python | 89.7 | ⏳ Queued | — |
+| 7 | [Dao-AILab/flash-attention](https://github.com/Dao-AILab/flash-attention) | 25,472 | Python | 93.3 | ✅ Contributed | `fix/bwd-pack-gqa-empty-shape` |
+| 8 | [tile-ai/tilelang](https://github.com/tile-ai/tilelang) | 9,162 | Python | 89.7 | ✅ Contributed | `fix/general-compress-bitmask` |
 | 9 | [NVIDIA/cutlass](https://github.com/NVIDIA/cutlass) | 10,866 | C++ | 89.2 | ⏳ Queued | — |
 | 10 | [facebookresearch/xformers](https://github.com/facebookresearch/xformers) | 10,595 | Python | 87.8 | ⏳ Queued | — |
 | 11 | [NVIDIA/Model-Optimizer](https://github.com/NVIDIA/Model-Optimizer) | 5,859 | Python | 87.1 | ⏳ Queued | — |
@@ -206,7 +206,7 @@
 | 2 | [deepspeedai/DeepSpeed](https://github.com/deepspeedai/DeepSpeed) | 43,497 | Python | 95.5 | ⏳ Queued | — |
 | 3 | [verl-project/verl](https://github.com/verl-project/verl) | 24,649 | Python | 93.5 | ✅ Contributed | `fix/rollout-corr-threshold-validation` |
 | 4 | [NVIDIA/Megatron-LM](https://github.com/NVIDIA/Megatron-LM) | 18,864 | Python | 93.5 | ⏳ Queued | — |
-| 5 | [huggingface/trl](https://github.com/huggingface/trl) | 20,063 | Python | 89.6 | ⏳ Queued | — |
+| 5 | [huggingface/trl](https://github.com/huggingface/trl) | 20,063 | Python | 89.6 | ✅ Contributed | `fix/chunked-logprob-centered-entropy` |
 | 6 | [huggingface/peft](https://github.com/huggingface/peft) | 22,049 | Python | 88.3 | ⏳ Queued | — |
 | 7 | [pytorch/torchtitan](https://github.com/pytorch/torchtitan) | 6,116 | Python | 87.2 | ⏳ Queued | — |
 | 8 | [axolotl-ai-cloud/axolotl](https://github.com/axolotl-ai-cloud/axolotl) | 12,815 | Python | 87.0 | ⏳ Queued | — |
@@ -253,7 +253,7 @@
 | 19 | [cloudflareresearch/infire](https://github.com/cloudflareresearch/infire) | 185 | Rust | 53.5 | ✅ Contributed | `fix/chat-template-map-get` |
 | 20 | [mozilla-ai/llamafile](https://github.com/mozilla-ai/llamafile) | 26,953 | C++ | 89.2 | ⏳ Queued | — |
 | 21 | [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) | 56,374 | C++ | 83.8 | ⏳ Queued | — |
-| 22 | [ml-explore/mlx-lm](https://github.com/ml-explore/mlx-lm) | 8,052 | Python | 81.7 | ⏳ Queued | — |
+| 22 | [ml-explore/mlx-lm](https://github.com/ml-explore/mlx-lm) | 8,052 | Python | 81.7 | ✅ Contributed | `fix/bpe-detokenizer-nul-and-finalize` |
 | 23 | [Tiiny-AI/PowerInfer](https://github.com/Tiiny-AI/PowerInfer) | 9,925 | C++ | 41.3 | ⏳ Queued | — |
 | 24 | [SafeAILab/EAGLE](https://github.com/SafeAILab/EAGLE) | 2,599 | Python | 35.9 | ⏳ Queued | — |
 | 25 | [FasterDecoding/Medusa](https://github.com/FasterDecoding/Medusa) | 2,782 | Jupyter Notebook | 35.0 | ⏳ Queued | — |

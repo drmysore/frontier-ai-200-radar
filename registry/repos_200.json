@@ -1,9 +1,9 @@
 {
   "generated_at": "2026-12-22T22:41:01.817371+00:00",
   "total_repos": 200,
-  "contributed_repos": 37,
-  "verified_branches": 45,
-  "queued_repos": 163,
+  "contributed_repos": 47,
+  "verified_branches": 55,
+  "queued_repos": 153,
   "domain_counts": {
     "agents_mcp": 25,
     "eval_systems": 25,
@@ -420,9 +420,11 @@
         "python"
       ],
       "momentum_score": 88.53,
-      "contribution_status": "queued",
-      "verified_branches": [],
-      "fork_url": ""
+      "contribution_status": "contributed",
+      "verified_branches": [
+        "fix/model-preferences-priority-bounds"
+      ],
+      "fork_url": "https://github.com/drmysore/python-sdk"
     },
     {
       "full_name": "SWE-agent/SWE-agent",
@@ -814,9 +816,11 @@
         "transformer"
       ],
       "momentum_score": 90.5,
-      "contribution_status": "queued",
-      "verified_branches": [],
-      "fork_url": ""
+      "contribution_status": "contributed",
+      "verified_branches": [
+        "fix/multichoice-regex-strip-and-empty-choice"
+      ],
+      "fork_url": "https://github.com/drmysore/lm-evaluation-harness"
     },
     {
       "full_name": "skypilot-org/skypilot",
@@ -1325,9 +1329,11 @@
       "pushed_at": "2026-12-21T17:15:55Z",
       "topics": [],
       "momentum_score": 84.86,
-      "contribution_status": "queued",
-      "verified_branches": [],
-      "fork_url": ""
+      "contribution_status": "contributed",
+      "verified_branches": [
+        "fix/validate-lora-einsum-weights-shape"
+      ],
+      "fork_url": "https://github.com/drmysore/gemma"
     },
     {
       "full_name": "lucidrains/x-transformers",
@@ -1373,9 +1379,11 @@
         "test-time-training"
       ],
       "momentum_score": 78.09,
-      "contribution_status": "queued",
-      "verified_branches": [],
-      "fork_url": ""
+      "contribution_status": "contributed",
+      "verified_branches": [
+        "fix/cached-causal-mask-implicit-nested-attn"
+      ],
+      "fork_url": "https://github.com/drmysore/titans-pytorch"
     },
     {
       "full_name": "state-spaces/mamba",
@@ -2512,9 +2520,11 @@
         "reinforcement-learning"
       ],
       "momentum_score": 86.56,
-      "contribution_status": "queued",
-      "verified_branches": [],
-      "fork_url": ""
+      "contribution_status": "contributed",
+      "verified_branches": [
+        "fix/filter-observation-tuple-index-validation"
+      ],
+      "fork_url": "https://github.com/drmysore/Gymnasium"
     },
     {
       "full_name": "isaac-sim/IsaacLab",
@@ -2834,9 +2844,11 @@
         "world-model"
       ],
       "momentum_score": 40.36,
-      "contribution_status": "queued",
-      "verified_branches": [],
-      "fork_url": ""
+      "contribution_status": "contributed",
+      "verified_branches": [
+        "fix/two-hot-upper-boundary"
+      ],
+      "fork_url": "https://github.com/drmysore/tdmpc2"
     },
     {
       "full_name": "openvla/openvla",
@@ -3130,9 +3142,11 @@
       "pushed_at": "2026-12-22T15:54:36Z",
       "topics": [],
       "momentum_score": 93.33,
-      "contribution_status": "queued",
-      "verified_branches": [],
-      "fork_url": ""
+      "contribution_status": "contributed",
+      "verified_branches": [
+        "fix/bwd-pack-gqa-empty-shape"
+      ],
+      "fork_url": "https://github.com/drmysore/flash-attention"
     },
     {
       "full_name": "tile-ai/tilelang",
@@ -3149,9 +3163,11 @@
       "pushed_at": "2026-12-22T08:37:03Z",
       "topics": [],
       "momentum_score": 89.74,
-      "contribution_status": "queued",
-      "verified_branches": [],
-      "fork_url": ""
+      "contribution_status": "contributed",
+      "verified_branches": [
+        "fix/general-compress-bitmask"
+      ],
+      "fork_url": "https://github.com/drmysore/tilelang"
     },
     {
       "full_name": "NVIDIA/cutlass",
@@ -3658,9 +3674,11 @@
       "pushed_at": "2026-12-22T20:17:38Z",
       "topics": [],
       "momentum_score": 89.62,
-      "contribution_status": "queued",
-      "verified_branches": [],
-      "fork_url": ""
+      "contribution_status": "contributed",
+      "verified_branches": [
+        "fix/chunked-logprob-centered-entropy"
+      ],
+      "fork_url": "https://github.com/drmysore/trl"
     },
     {
       "full_name": "huggingface/peft",
@@ -4669,9 +4687,11 @@
         "mlx"
       ],
       "momentum_score": 81.67,
-      "contribution_status": "queued",
-      "verified_branches": [],
-      "fork_url": ""
+      "contribution_status": "contributed",
+      "verified_branches": [
+        "fix/bpe-detokenizer-nul-and-finalize"
+      ],
+      "fork_url": "https://github.com/drmysore/mlx-lm"
     },
     {
       "full_name": "Tiiny-AI/PowerInfer",
@@ -4744,5 +4764,5 @@
       "fork_url": ""
     }
   ],
-  "updated_at": "2026-12-22T22:51:50.167947+00:00"
+  "updated_at": "2026-12-22T23:49:23.616490+00:00"
 }
