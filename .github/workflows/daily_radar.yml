@@ -1,0 +1,68 @@
+name: Daily Frontier AI 200-Repo Radar Sync
+
+on:
+  schedule:
+    # Runs daily at 17:00 UTC (9:00 AM PT / 10:00 AM PDT)
+    - cron: "0 17 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  daily-radar-refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install radar package and pytest
+        run: pip install -e ".[dev]"
+
+      - name: Refresh 200-repo live metadata, catalog, daily report, and queue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          DATE_STR="$(date -u +%Y-%m-%d)"
+          PYTHONPATH=src python -m frontier_radar.discover
+          PYTHONPATH=src python - <<'PYEOF'
+          from datetime import datetime, timezone
+          from pathlib import Path
+          from frontier_radar import generate_all_artifacts, save_daily_queue
+
+          root = Path(".")
+          today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+          summary = generate_all_artifacts(root, date_str=today)
+          queue = save_daily_queue(
+              root / "registry" / "repos_200.json",
+              root / "queue" / "daily_queue.json",
+              batch_size=10,
+              day_label=today,
+          )
+          print(
+              f"Refreshed {summary['total_repos']} repos "
+              f"({summary['contributed_repos']} contributed / {summary['verified_branches']} branches, "
+              f"{queue['batch_size']} queued for next wave)"
+          )
+          PYEOF
+
+      - name: Verify radar invariants with pytest
+        run: PYTHONPATH=src pytest -v
+
+      - name: Commit updated radar snapshot if changed
+        run: |
+          if git diff --quiet && [ -z "$(git ls-files --others --exclude-standard)" ]; then
+            echo "No radar changes to commit."
+            exit 0
+          fi
+          DATE_STR="$(date -u +%Y-%m-%d)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add registry/ docs/TOP_200_FRONTIER_AI_REPOS.md queue/daily_queue.json reports/
+          git commit -m "chore(radar): automated daily sync ${DATE_STR}"
+          git push
