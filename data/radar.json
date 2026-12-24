@@ -1,0 +1,2016 @@
+{
+  "fetched_at": "2026-12-24T17:10:22Z",
+  "total_repos": 200,
+  "categories": [
+    "LLM Inference",
+    "GPU Kernels",
+    "Speculative/Edge",
+    "JEPA & World Models",
+    "RLVR/Reasoning",
+    "Frontier Architectures",
+    "AI Agents",
+    "Evaluation"
+  ],
+  "repos": [
+    {
+      "name": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "stars": 99524,
+      "created_at": "2023-02-09",
+      "pushed_at": "2026-12-24",
+      "category": "LLM Inference",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "deepseek-ai/DeepInfer",
+      "url": "https://github.com/deepseek-ai/DeepInfer",
+      "stars": 28230,
+      "created_at": "2026-10-16",
+      "pushed_at": "2026-12-16",
+      "category": "LLM Inference",
+      "description": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "mlc-ai/web-llm",
+      "url": "https://github.com/mlc-ai/web-llm",
+      "stars": 19506,
+      "created_at": "2023-04-13",
+      "pushed_at": "2026-12-12",
+      "category": "LLM Inference",
+      "description": "High-performance In-browser LLM Inference Engine",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "FlashML-org/FreeToken",
+      "url": "https://github.com/FlashML-org/FreeToken",
+      "stars": 18146,
+      "created_at": "2026-07-20",
+      "pushed_at": "2026-12-18",
+      "category": "LLM Inference",
+      "description": "FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently.",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "alibaba/MNN",
+      "url": "https://github.com/alibaba/MNN",
+      "stars": 16844,
+      "created_at": "2019-04-15",
+      "pushed_at": "2026-12-24",
+      "category": "LLM Inference",
+      "description": "MNN: A blazing-fast, lightweight inference engine battle-tested by Alibaba, powering high-performance on-device LLMs and Edge AI.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "openvinotoolkit/openvino",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "stars": 13927,
+      "created_at": "2018-10-15",
+      "pushed_at": "2026-12-24",
+      "category": "LLM Inference",
+      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "Lightning-AI/litgpt",
+      "url": "https://github.com/Lightning-AI/litgpt",
+      "stars": 13801,
+      "created_at": "2023-05-04",
+      "pushed_at": "2026-12-09",
+      "category": "LLM Inference",
+      "description": "20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "LMCache/LMCache",
+      "url": "https://github.com/LMCache/LMCache",
+      "stars": 12687,
+      "created_at": "2024-05-28",
+      "pushed_at": "2026-12-24",
+      "category": "LLM Inference",
+      "description": "LMCache: Supercharge Your LLM with the Fastest KV Cache Layer",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "bentoml/OpenLLM",
+      "url": "https://github.com/bentoml/OpenLLM",
+      "stars": 12637,
+      "created_at": "2023-04-19",
+      "pushed_at": "2026-12-21",
+      "category": "LLM Inference",
+      "description": "Run any open-source LLMs, such as DeepSeek and Llama, as OpenAI compatible API endpoint in the cloud.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "ai-dynamo/dynamo",
+      "url": "https://github.com/ai-dynamo/dynamo",
+      "stars": 8766,
+      "created_at": "2025-03-03",
+      "pushed_at": "2026-12-24",
+      "category": "LLM Inference",
+      "description": "A Datacenter Scale Distributed Inference Serving Framework",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "InternLM/lmdeploy",
+      "url": "https://github.com/InternLM/lmdeploy",
+      "stars": 8180,
+      "created_at": "2023-06-15",
+      "pushed_at": "2026-12-24",
+      "category": "LLM Inference",
+      "description": "LMDeploy is a toolkit for compressing, deploying, and serving LLMs.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "kvcache-ai/Mooncake",
+      "url": "https://github.com/kvcache-ai/Mooncake",
+      "stars": 7359,
+      "created_at": "2024-06-25",
+      "pushed_at": "2026-12-24",
+      "category": "LLM Inference",
+      "description": "Mooncake is the serving platform for Kimi, a leading LLM service provided by Moonshot AI.",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "lemonade-sdk/lemonade",
+      "url": "https://github.com/lemonade-sdk/lemonade",
+      "stars": 6514,
+      "created_at": "2025-05-15",
+      "pushed_at": "2026-12-24",
+      "category": "LLM Inference",
+      "description": "Lemonade helps users discover and run local AI apps by serving optimized LLMs right from their own GPUs and NPUs. Join our discord: https://discord.gg/5xXzkMu8Zk",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "kserve/kserve",
+      "url": "https://github.com/kserve/kserve",
+      "stars": 6353,
+      "created_at": "2019-03-27",
+      "pushed_at": "2026-12-23",
+      "category": "LLM Inference",
+      "description": "Standardized Distributed Generative and Predictive AI Inference Platform for Scalable, Multi-Framework Deployment on Kubernetes",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "gpustack/gpustack",
+      "url": "https://github.com/gpustack/gpustack",
+      "stars": 6286,
+      "created_at": "2024-05-11",
+      "pushed_at": "2026-12-24",
+      "category": "LLM Inference",
+      "description": "A GPU cluster manager for high-performance AI model serving (vLLM, SGLang) and on-demand SSH-accessible GPU instances.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "cactus-compute/jacobi",
+      "url": "https://github.com/cactus-compute/jacobi",
+      "stars": 6217,
+      "created_at": "2025-04-23",
+      "pushed_at": "2026-12-21",
+      "category": "LLM Inference",
+      "description": "ML framework for Rust via XLA/PJRT for all backends.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "Michael-A-Kuykendall/shimmy",
+      "url": "https://github.com/Michael-A-Kuykendall/shimmy",
+      "stars": 6059,
+      "created_at": "2025-08-28",
+      "pushed_at": "2026-11-12",
+      "category": "LLM Inference",
+      "description": "⚡ Pure-Rust WebGPU inference engine — OpenAI-API compatible, GGUF native, runs on any GPU. No Python. No llama.cpp. Single binary.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "llm-d/llm-d",
+      "url": "https://github.com/llm-d/llm-d",
+      "stars": 5537,
+      "created_at": "2025-04-29",
+      "pushed_at": "2026-12-24",
+      "category": "LLM Inference",
+      "description": "State of the art inference performance with modern accelerators on Kubernetes",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "mw00/project-maya",
+      "url": "https://github.com/mw00/project-maya",
+      "stars": 4466,
+      "created_at": "2026-10-06",
+      "pushed_at": "2026-12-24",
+      "category": "LLM Inference",
+      "description": "Run 26B-748B open MoE models locally across VRAM, RAM & NVMe on NVIDIA, AMD & Intel Arc (from 8 GB VRAM). Browser dashboard, OpenAI/Anthropic APIs, Linux & Windows.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "AtomicBot-ai/Atomic-Chat",
+      "url": "https://github.com/AtomicBot-ai/Atomic-Chat",
+      "stars": 4409,
+      "created_at": "2026-03-31",
+      "pushed_at": "2026-12-24",
+      "category": "LLM Inference",
+      "description": "Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "ModelTC/LightLLM",
+      "url": "https://github.com/ModelTC/LightLLM",
+      "stars": 4395,
+      "created_at": "2023-07-22",
+      "pushed_at": "2026-12-24",
+      "category": "LLM Inference",
+      "description": "LightLLM is a Python-based LLM (Large Language Model) inference and serving framework, notable for its lightweight design, easy scalability, and high-speed performance.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "Covex-Code/covex-neuron",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "stars": 3444,
+      "created_at": "2026-12-05",
+      "pushed_at": "2026-12-24",
+      "category": "LLM Inference",
+      "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "lightseekorg/tokenspeed",
+      "url": "https://github.com/lightseekorg/tokenspeed",
+      "stars": 3136,
+      "created_at": "2026-05-06",
+      "pushed_at": "2026-12-24",
+      "category": "LLM Inference",
+      "description": "TokenSpeed is a speed-of-light LLM inference engine.",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "ai-dynamo/nixl",
+      "url": "https://github.com/ai-dynamo/nixl",
+      "stars": 1436,
+      "created_at": "2025-03-05",
+      "pushed_at": "2026-12-24",
+      "category": "LLM Inference",
+      "description": "NVIDIA Inference Xfer Library (NIXL)",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "cloudflareresearch/infire",
+      "url": "https://github.com/cloudflareresearch/infire",
+      "stars": 189,
+      "created_at": "2026-11-26",
+      "pushed_at": "2026-12-10",
+      "category": "LLM Inference",
+      "description": "",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "Dao-AILab/flash-attention",
+      "url": "https://github.com/Dao-AILab/flash-attention",
+      "stars": 25475,
+      "created_at": "2022-05-19",
+      "pushed_at": "2026-12-23",
+      "category": "GPU Kernels",
+      "description": "Fast and memory-efficient exact attention",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "deepseek-ai/FlashMLA",
+      "url": "https://github.com/deepseek-ai/FlashMLA",
+      "stars": 13384,
+      "created_at": "2025-02-21",
+      "pushed_at": "2026-12-02",
+      "category": "GPU Kernels",
+      "description": "FlashMLA: Efficient Multi-head Latent Attention Kernels",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "NVIDIA/cutlass",
+      "url": "https://github.com/NVIDIA/cutlass",
+      "stars": 10873,
+      "created_at": "2017-11-30",
+      "pushed_at": "2026-12-22",
+      "category": "GPU Kernels",
+      "description": "CUDA Templates and Python DSLs for High-Performance Linear Algebra",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "NVIDIA/cuda-samples",
+      "url": "https://github.com/NVIDIA/cuda-samples",
+      "stars": 9876,
+      "created_at": "2018-03-27",
+      "pushed_at": "2026-11-04",
+      "category": "GPU Kernels",
+      "description": "Samples for CUDA Developers which demonstrates features in CUDA Toolkit",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "deepseek-ai/DeepGEMM",
+      "url": "https://github.com/deepseek-ai/DeepGEMM",
+      "stars": 9298,
+      "created_at": "2025-02-13",
+      "pushed_at": "2026-11-26",
+      "category": "GPU Kernels",
+      "description": "DeepGEMM: clean and efficient BLAS kernel library on GPU",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "tile-ai/tilelang",
+      "url": "https://github.com/tile-ai/tilelang",
+      "stars": 9171,
+      "created_at": "2024-10-03",
+      "pushed_at": "2026-12-24",
+      "category": "GPU Kernels",
+      "description": "Domain-specific language designed to streamline the development of high-performance GPU/CPU/Accelerators kernels",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "flashinfer-ai/flashinfer",
+      "url": "https://github.com/flashinfer-ai/flashinfer",
+      "stars": 7170,
+      "created_at": "2023-07-22",
+      "pushed_at": "2026-12-23",
+      "category": "GPU Kernels",
+      "description": "FlashInfer: Kernel Library for LLM Serving",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "linkedin/Liger-Kernel",
+      "url": "https://github.com/linkedin/Liger-Kernel",
+      "stars": 6745,
+      "created_at": "2024-08-06",
+      "pushed_at": "2026-12-16",
+      "category": "GPU Kernels",
+      "description": "Efficient Triton Kernels for LLM Training",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "Rust-GPU/rust-cuda",
+      "url": "https://github.com/Rust-GPU/rust-cuda",
+      "stars": 5448,
+      "created_at": "2021-10-17",
+      "pushed_at": "2026-09-30",
+      "category": "GPU Kernels",
+      "description": "Ecosystem of libraries and tools for writing and executing fast GPU code fully in Rust.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "thu-ml/SageAttention",
+      "url": "https://github.com/thu-ml/SageAttention",
+      "stars": 4056,
+      "created_at": "2024-10-03",
+      "pushed_at": "2026-12-04",
+      "category": "GPU Kernels",
+      "description": "[ICLR2025, ICML2025, NeurIPS2025 Spotlight] Quantized Attention achieves speedup of 2-5x compared to FlashAttention, without losing end-to-end metrics across language, image,...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "thu-ml/TurboDiffusion",
+      "url": "https://github.com/thu-ml/TurboDiffusion",
+      "stars": 3880,
+      "created_at": "2025-12-06",
+      "pushed_at": "2026-11-04",
+      "category": "GPU Kernels",
+      "description": "TurboDiffusion: 100–200× Acceleration for Video Diffusion Models",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "HazyResearch/ThunderKittens",
+      "url": "https://github.com/HazyResearch/ThunderKittens",
+      "stars": 3846,
+      "created_at": "2024-03-04",
+      "pushed_at": "2026-12-22",
+      "category": "GPU Kernels",
+      "description": "Tile primitives for speedy kernels",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "NVIDIA/cccl",
+      "url": "https://github.com/NVIDIA/cccl",
+      "stars": 2619,
+      "created_at": "2020-09-17",
+      "pushed_at": "2026-12-23",
+      "category": "GPU Kernels",
+      "description": "CUDA Core Compute Libraries",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "chelsea0x3b/cudarc",
+      "url": "https://github.com/chelsea0x3b/cudarc",
+      "stars": 1263,
+      "created_at": "2022-09-16",
+      "pushed_at": "2026-09-24",
+      "category": "GPU Kernels",
+      "description": "Safe rust wrapper around CUDA toolkit",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "NVIDIA/cudnn-frontend",
+      "url": "https://github.com/NVIDIA/cudnn-frontend",
+      "stars": 1031,
+      "created_at": "2021-01-22",
+      "pushed_at": "2026-12-24",
+      "category": "GPU Kernels",
+      "description": "cuDNN Frontend is NVIDIA's modern, open-source entry point to the cuDNN library and a growing collection of high-performance open-source kernels.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "NVIDIA/nvbench",
+      "url": "https://github.com/NVIDIA/nvbench",
+      "stars": 961,
+      "created_at": "2021-03-03",
+      "pushed_at": "2026-12-04",
+      "category": "GPU Kernels",
+      "description": "CUDA Kernel Benchmarking Library",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "flashrt-project/FlashRT",
+      "url": "https://github.com/flashrt-project/FlashRT",
+      "stars": 880,
+      "created_at": "2026-04-28",
+      "pushed_at": "2026-12-24",
+      "category": "GPU Kernels",
+      "description": "FlashRT is a high-performance realtime inference engine for small-batch, latency-sensitive AI workloads. The flagship integration is production VLA control for Pi0, Pi0.5,...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "pegainfer-project/pegainfer",
+      "url": "https://github.com/pegainfer-project/pegainfer",
+      "stars": 772,
+      "created_at": "2026-02-17",
+      "pushed_at": "2026-12-23",
+      "category": "GPU Kernels",
+      "description": "Pure Rust + CUDA LLM inference engine — no PyTorch, OpenAI-compatible, serves Qwen3 to Kimi-K2",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "deepseek-ai/DeepGEMM-Ascend",
+      "url": "https://github.com/deepseek-ai/DeepGEMM-Ascend",
+      "stars": 697,
+      "created_at": "2026-09-29",
+      "pushed_at": "2026-11-26",
+      "category": "GPU Kernels",
+      "description": "DeepGEMM-Ascend: clean and efficient matrix multiplication kernel library for Huawei Ascend NPUs",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "inclusionAI/cuLA",
+      "url": "https://github.com/inclusionAI/cuLA",
+      "stars": 566,
+      "created_at": "2026-04-02",
+      "pushed_at": "2026-12-23",
+      "category": "GPU Kernels",
+      "description": "CUDA kernels for linear attention variants, written in CuTe DSL and CUTLASS C++.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "KernelTuner/kernel_tuner",
+      "url": "https://github.com/KernelTuner/kernel_tuner",
+      "stars": 431,
+      "created_at": "2016-03-28",
+      "pushed_at": "2026-12-24",
+      "category": "GPU Kernels",
+      "description": "Kernel Tuner",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "openxla/tokamax",
+      "url": "https://github.com/openxla/tokamax",
+      "stars": 360,
+      "created_at": "2025-04-25",
+      "pushed_at": "2026-12-24",
+      "category": "GPU Kernels",
+      "description": "Tokamax: A GPU and TPU kernel library.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "pegainfer-project/kern",
+      "url": "https://github.com/pegainfer-project/kern",
+      "stars": 278,
+      "created_at": "2026-08-29",
+      "pushed_at": "2026-12-12",
+      "category": "GPU Kernels",
+      "description": "Model-agnostic GPU runtime for LLM inference in Rust. Ship models as verified manifests + CUDA kernels — run standalone or drop into vLLM & SGLang.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "turbo-tan/tqllm",
+      "url": "https://github.com/turbo-tan/tqllm",
+      "stars": 227,
+      "created_at": "2026-10-02",
+      "pushed_at": "2026-12-24",
+      "category": "GPU Kernels",
+      "description": "Fast C++ LLM inference engine for NVIDIA (CUDA), Apple Silicon (Metal) and AMD (Vulkan): Qwen4, DeepSeek-V4.1-Flash, Qwen3.8, Gemma 4, Inkling-2, GLM and MiniMax on your own...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "IST-DASLab/qutlass",
+      "url": "https://github.com/IST-DASLab/qutlass",
+      "stars": 207,
+      "created_at": "2025-06-24",
+      "pushed_at": "2026-09-02",
+      "category": "GPU Kernels",
+      "description": "QuTLASS: CUTLASS-Powered Quantized BLAS for Deep Learning",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "stars": 140514,
+      "created_at": "2023-03-10",
+      "pushed_at": "2026-12-24",
+      "category": "Speculative/Edge",
+      "description": "LLM inference in C/C++",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "stars": 68742,
+      "created_at": "2026-09-24",
+      "pushed_at": "2026-12-23",
+      "category": "Speculative/Edge",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "JustVugg/colibri",
+      "url": "https://github.com/JustVugg/colibri",
+      "stars": 57589,
+      "created_at": "2026-07-01",
+      "pushed_at": "2026-12-24",
+      "category": "Speculative/Edge",
+      "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the...",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "stars": 26231,
+      "created_at": "2026-02-13",
+      "pushed_at": "2026-12-23",
+      "category": "Speculative/Edge",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "antirez/ds4",
+      "url": "https://github.com/antirez/ds4",
+      "stars": 25275,
+      "created_at": "2026-05-06",
+      "pushed_at": "2026-12-19",
+      "category": "Speculative/Edge",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "stars": 24923,
+      "created_at": "2026-06-12",
+      "pushed_at": "2026-12-24",
+      "category": "Speculative/Edge",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "FareedKhan-dev/kimi-k3-in-c",
+      "url": "https://github.com/FareedKhan-dev/kimi-k3-in-c",
+      "stars": 13579,
+      "created_at": "2026-08-01",
+      "pushed_at": "2026-11-16",
+      "category": "Speculative/Edge",
+      "description": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "stars": 9769,
+      "created_at": "2026-10-06",
+      "pushed_at": "2026-12-24",
+      "category": "Speculative/Edge",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "ml-explore/mlx-lm",
+      "url": "https://github.com/ml-explore/mlx-lm",
+      "stars": 8069,
+      "created_at": "2025-03-11",
+      "pushed_at": "2026-12-17",
+      "category": "Speculative/Edge",
+      "description": "Run LLMs with MLX",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "drumih/turbo-fieldfare",
+      "url": "https://github.com/drumih/turbo-fieldfare",
+      "stars": 7511,
+      "created_at": "2026-07-17",
+      "pushed_at": "2026-11-24",
+      "category": "Speculative/Edge",
+      "description": "Gemma 4 26B-A4B inference in ~2 GB of RAM on any M-series MacBook",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "deepseek-ai/DeepSpec",
+      "url": "https://github.com/deepseek-ai/DeepSpec",
+      "stars": 7372,
+      "created_at": "2026-06-26",
+      "pushed_at": "2026-07-09",
+      "category": "Speculative/Edge",
+      "description": "DeepSpec: a full-stack codebase for training and evaluating speculative decoding algorithms",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "mizorewww/laya-mlx",
+      "url": "https://github.com/mizorewww/laya-mlx",
+      "stars": 7160,
+      "created_at": "2026-09-19",
+      "pushed_at": "2026-12-12",
+      "category": "Speculative/Edge",
+      "description": "Native MLX runtime for Laya typed decision models — 7–14 ms short decisions on M3 Max. No text generation, PyTorch, or cloud API.",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "FlashML-org/FreeVideo",
+      "url": "https://github.com/FlashML-org/FreeVideo",
+      "stars": 6605,
+      "created_at": "2026-09-13",
+      "pushed_at": "2026-12-24",
+      "category": "Speculative/Edge",
+      "description": "Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware.",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "z-lab/dflash",
+      "url": "https://github.com/z-lab/dflash",
+      "stars": 6335,
+      "created_at": "2026-01-04",
+      "pushed_at": "2026-12-02",
+      "category": "Speculative/Edge",
+      "description": "DFlash: Block Diffusion for Flash Speculative Decoding",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "NVIDIA/Model-Optimizer",
+      "url": "https://github.com/NVIDIA/Model-Optimizer",
+      "stars": 5862,
+      "created_at": "2024-04-23",
+      "pushed_at": "2026-12-24",
+      "category": "Speculative/Edge",
+      "description": "A unified library of SOTA model optimization techniques like quantization, distillation, pruning, neural architecture search, speculative decoding, etc. It compresses deep...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "0xShug0/audio.cpp",
+      "url": "https://github.com/0xShug0/audio.cpp",
+      "stars": 5117,
+      "created_at": "2026-06-23",
+      "pushed_at": "2026-12-24",
+      "category": "Speculative/Edge",
+      "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized...",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "incoai/splash",
+      "url": "https://github.com/incoai/splash",
+      "stars": 4911,
+      "created_at": "2026-09-18",
+      "pushed_at": "2026-12-23",
+      "category": "Speculative/Edge",
+      "description": "A local inference engine for Apple silicon, built around the model.",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "raullenchai/Rapid-MLX",
+      "url": "https://github.com/raullenchai/Rapid-MLX",
+      "stars": 4293,
+      "created_at": "2026-02-25",
+      "pushed_at": "2026-12-24",
+      "category": "Speculative/Edge",
+      "description": "Rapid-MLX is an open-source (Apache 2.0) OpenAI- and Anthropic-compatible LLM inference server for Apple Silicon, built on MLX, focused on reliable tool calling for coding...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "simplexai-labs/PolyStrata",
+      "url": "https://github.com/simplexai-labs/PolyStrata",
+      "stars": 3124,
+      "created_at": "2026-10-06",
+      "pushed_at": "2026-12-24",
+      "category": "Speculative/Edge",
+      "description": "Run large AI models on your own PC: Qwen3.8-Flash-Next on Strata's engine, and GLM 5.3 Flash, DeepSeek V4 Flash, LFM2.5, Qwen3.6, Ornith 1.5, Gemma 4, Tiel Coder and MiniCPM-V...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "Luce-Org/lucebox",
+      "url": "https://github.com/Luce-Org/lucebox",
+      "stars": 3092,
+      "created_at": "2026-04-03",
+      "pushed_at": "2026-12-23",
+      "category": "Speculative/Edge",
+      "description": "Lucebox inference engine for heterogeneous hardware & consumer GPUs",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "youssofal/MTPLX",
+      "url": "https://github.com/youssofal/MTPLX",
+      "stars": 3059,
+      "created_at": "2026-05-02",
+      "pushed_at": "2026-12-22",
+      "category": "Speculative/Edge",
+      "description": "The project that brought MTP to the Mac, rebuilt in custom Metal. Run Qwen4-35B-A3B (Qwen 4 35B) at up to 274 tok/s lossless / 300 S-Mode on M5 Ultra and 203 lossless / 226...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "syv-ai/HyperQwen",
+      "url": "https://github.com/syv-ai/HyperQwen",
+      "stars": 2900,
+      "created_at": "2026-08-15",
+      "pushed_at": "2026-12-14",
+      "category": "Speculative/Edge",
+      "description": "Serve large Qwen models fast on the GPUs you actually own. Qwen3.8-27B on a single 24 GB card with vLLM: 127 tok/s single-user (381 when the answer quotes the prompt), ~1,035...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "ashhart/TensorFold",
+      "url": "https://github.com/ashhart/TensorFold",
+      "stars": 2857,
+      "created_at": "2026-06-19",
+      "pushed_at": "2026-12-24",
+      "category": "Speculative/Edge",
+      "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "SafeAILab/EAGLE",
+      "url": "https://github.com/SafeAILab/EAGLE",
+      "stars": 2599,
+      "created_at": "2023-12-07",
+      "pushed_at": "2026-02-20",
+      "category": "Speculative/Edge",
+      "description": "Official Implementation of EAGLE-1 (ICML'24), EAGLE-2 (EMNLP'24), and EAGLE-3 (NeurIPS'25).",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "sgl-project/SpecForge",
+      "url": "https://github.com/sgl-project/SpecForge",
+      "stars": 1341,
+      "created_at": "2025-06-09",
+      "pushed_at": "2026-12-24",
+      "category": "Speculative/Edge",
+      "description": "Train speculative decoding models effortlessly and port them smoothly to SGLang serving.",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "NVIDIA/cosmos",
+      "url": "https://github.com/NVIDIA/cosmos",
+      "stars": 12699,
+      "created_at": "2024-12-30",
+      "pushed_at": "2026-12-23",
+      "category": "JEPA & World Models",
+      "description": "NVIDIA Cosmos is an open platform of world models, datasets, and tools that enables developers to build Physical AI for robots, autonomous vehicles, smart infrastructure, and more.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "NVlabs/Sana",
+      "url": "https://github.com/NVlabs/Sana",
+      "stars": 10069,
+      "created_at": "2024-10-11",
+      "pushed_at": "2026-12-24",
+      "category": "JEPA & World Models",
+      "description": "SANA & Sol: Efficient Generative Models and Full-Stack Training & Inference Engines for Image, Video, World Modeling and Robotics",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "deeplethe/utopia",
+      "url": "https://github.com/deeplethe/utopia",
+      "stars": 7160,
+      "created_at": "2026-08-07",
+      "pushed_at": "2026-12-24",
+      "category": "JEPA & World Models",
+      "description": "World's first open-source enterprise world model.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "facebookresearch/vjepa2",
+      "url": "https://github.com/facebookresearch/vjepa2",
+      "stars": 5070,
+      "created_at": "2025-04-25",
+      "pushed_at": "2026-10-29",
+      "category": "JEPA & World Models",
+      "description": "PyTorch code and models for VJEPA2 self-supervised learning from video.",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "lucas-maes/le-wm",
+      "url": "https://github.com/lucas-maes/le-wm",
+      "stars": 4736,
+      "created_at": "2026-03-13",
+      "pushed_at": "2026-05-26",
+      "category": "JEPA & World Models",
+      "description": "Official code base for LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "Robbyant/lingbot-world",
+      "url": "https://github.com/Robbyant/lingbot-world",
+      "stars": 4617,
+      "created_at": "2026-01-28",
+      "pushed_at": "2026-07-09",
+      "category": "JEPA & World Models",
+      "description": "Advancing Open-source World Models",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "danijar/dreamerv3",
+      "url": "https://github.com/danijar/dreamerv3",
+      "stars": 4081,
+      "created_at": "2023-01-14",
+      "pushed_at": "2026-10-04",
+      "category": "JEPA & World Models",
+      "description": "Mastering Diverse Domains through World Models",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "lightly-ai/lightly",
+      "url": "https://github.com/lightly-ai/lightly",
+      "stars": 3849,
+      "created_at": "2020-10-13",
+      "pushed_at": "2026-12-16",
+      "category": "JEPA & World Models",
+      "description": "A python library for self-supervised learning and latent world models on images.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "DAXIAORobotics/kairos",
+      "url": "https://github.com/DAXIAORobotics/kairos",
+      "stars": 3327,
+      "created_at": "2025-12-02",
+      "pushed_at": "2026-09-15",
+      "category": "JEPA & World Models",
+      "description": "Official code for world model Kairos",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "SkyworkAI/Matrix-Game",
+      "url": "https://github.com/SkyworkAI/Matrix-Game",
+      "stars": 3092,
+      "created_at": "2025-05-06",
+      "pushed_at": "2026-10-29",
+      "category": "JEPA & World Models",
+      "description": "Matrix-Game 4.0: Streaming Neural Rendering for Playable Games",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "Tencent-Hunyuan/HunyuanWorld-1.0",
+      "url": "https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0",
+      "stars": 3054,
+      "created_at": "2025-07-18",
+      "pushed_at": "2026-04-15",
+      "category": "JEPA & World Models",
+      "description": "Generating Immersive, Explorable, and Interactive 3D Worlds from Words or Pixels with Hunyuan3D World Model",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "nv-tlabs/lyra",
+      "url": "https://github.com/nv-tlabs/lyra",
+      "stars": 3041,
+      "created_at": "2025-09-09",
+      "pushed_at": "2026-07-20",
+      "category": "JEPA & World Models",
+      "description": "Project Lyra: Open Generative 3D World Models",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "Tencent-Hunyuan/HY-World-2.0",
+      "url": "https://github.com/Tencent-Hunyuan/HY-World-2.0",
+      "stars": 3019,
+      "created_at": "2026-04-10",
+      "pushed_at": "2026-08-12",
+      "category": "JEPA & World Models",
+      "description": "HY-World 2.0: A Multi-Modal World Model for Reconstructing, Generating, and Simulating 3D Worlds",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "NVlabs/LongLive",
+      "url": "https://github.com/NVlabs/LongLive",
+      "stars": 2988,
+      "created_at": "2025-09-22",
+      "pushed_at": "2026-12-20",
+      "category": "JEPA & World Models",
+      "description": "Agentic, Robotic, Transferable, Infra-native, Interactive Long Video Gen",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "open-gigaai/giga-brain-0",
+      "url": "https://github.com/open-gigaai/giga-brain-0",
+      "stars": 2683,
+      "created_at": "2025-09-26",
+      "pushed_at": "2026-09-09",
+      "category": "JEPA & World Models",
+      "description": "GigaBrain-0: A World Model-Powered Vision-Language-Action Model",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "HybridRobotics/supermimic",
+      "url": "https://github.com/HybridRobotics/supermimic",
+      "stars": 2494,
+      "created_at": "2026-11-10",
+      "pushed_at": "2026-12-19",
+      "category": "JEPA & World Models",
+      "description": "Humanoid whole-body motion tracking with one differentiable world model.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "galilai-group/stable-worldmodel",
+      "url": "https://github.com/galilai-group/stable-worldmodel",
+      "stars": 2358,
+      "created_at": "2025-06-27",
+      "pushed_at": "2026-10-02",
+      "category": "JEPA & World Models",
+      "description": "A platform for reproducible world model research and evaluation",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "PKU-YuanGroup/Helios",
+      "url": "https://github.com/PKU-YuanGroup/Helios",
+      "stars": 2319,
+      "created_at": "2026-03-02",
+      "pushed_at": "2026-11-01",
+      "category": "JEPA & World Models",
+      "description": "[TPAMI 2026🔥] Helios: Real Real-Time Long Video Generation Model",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "Robbyant/lingbot-va",
+      "url": "https://github.com/Robbyant/lingbot-va",
+      "stars": 2020,
+      "created_at": "2026-01-29",
+      "pushed_at": "2026-07-09",
+      "category": "JEPA & World Models",
+      "description": "[RSS 2026] Causal video-action world model for generalist robot control",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "Thinklab-SJTU/Bench2Drive",
+      "url": "https://github.com/Thinklab-SJTU/Bench2Drive",
+      "stars": 1995,
+      "created_at": "2024-04-23",
+      "pushed_at": "2026-11-16",
+      "category": "JEPA & World Models",
+      "description": "[NeurIPS 2024 Datasets and Benchmarks Track] Closed-Loop E2E-AD Benchmark Enhanced by World Model RL Expert",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "boundless-large-model/boundless-world-model",
+      "url": "https://github.com/boundless-large-model/boundless-world-model",
+      "stars": 1807,
+      "created_at": "2026-03-24",
+      "pushed_at": "2026-09-09",
+      "category": "JEPA & World Models",
+      "description": "High-fidelity world models for general embodied intelligence, such as data engines and world simulators.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "Tencent-Hunyuan/HY-WorldPlay",
+      "url": "https://github.com/Tencent-Hunyuan/HY-WorldPlay",
+      "stars": 1650,
+      "created_at": "2025-12-10",
+      "pushed_at": "2026-11-25",
+      "category": "JEPA & World Models",
+      "description": "HY-World 1.5: A Systematic Framework for Interactive World Modeling with Real-Time Latency and Geometric Consistency",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "galilai-group/lejepa",
+      "url": "https://github.com/galilai-group/lejepa",
+      "stars": 1449,
+      "created_at": "2025-11-11",
+      "pushed_at": "2026-01-25",
+      "category": "JEPA & World Models",
+      "description": "",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "nicklashansen/tdmpc2",
+      "url": "https://github.com/nicklashansen/tdmpc2",
+      "stars": 1025,
+      "created_at": "2023-10-26",
+      "pushed_at": "2026-10-20",
+      "category": "JEPA & World Models",
+      "description": "Code for \"TD-MPC2: Scalable, Robust World Models for Continuous Control\"",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "MLO-lab/LeVJEPA",
+      "url": "https://github.com/MLO-lab/LeVJEPA",
+      "stars": 304,
+      "created_at": "2026-08-28",
+      "pushed_at": "2026-12-04",
+      "category": "JEPA & World Models",
+      "description": "Efficient & Scalable Video Pretraining without the Heuristics",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "hiyouga/LlamaFactory",
+      "url": "https://github.com/hiyouga/LlamaFactory",
+      "stars": 76703,
+      "created_at": "2023-05-28",
+      "pushed_at": "2026-12-24",
+      "category": "RLVR/Reasoning",
+      "description": "Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "verl-project/verl",
+      "url": "https://github.com/verl-project/verl",
+      "stars": 24661,
+      "created_at": "2024-10-31",
+      "pushed_at": "2026-12-24",
+      "category": "RLVR/Reasoning",
+      "description": "verl/HybridFlow: A Flexible and Efficient RL Post-Training Framework",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "huggingface/trl",
+      "url": "https://github.com/huggingface/trl",
+      "stars": 20080,
+      "created_at": "2020-03-27",
+      "pushed_at": "2026-12-24",
+      "category": "RLVR/Reasoning",
+      "description": "Train transformer language models with reinforcement learning.",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "modelscope/ms-swift",
+      "url": "https://github.com/modelscope/ms-swift",
+      "stars": 16365,
+      "created_at": "2023-08-01",
+      "pushed_at": "2026-12-24",
+      "category": "RLVR/Reasoning",
+      "description": "ModelScope's open-source LLM training framework: fine-tune and post-train 1000+ LLMs, multimodal and MoE models with SFT, LoRA, RLHF, GRPO and agentic RL on Megatron,...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "Farama-Foundation/Gymnasium",
+      "url": "https://github.com/Farama-Foundation/Gymnasium",
+      "stars": 12944,
+      "created_at": "2022-09-08",
+      "pushed_at": "2026-12-24",
+      "category": "RLVR/Reasoning",
+      "description": "A standard API for single-agent reinforcement learning environments, with popular reference environments and related utilities (formerly Gym)",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "OpenPipe/ART",
+      "url": "https://github.com/OpenPipe/ART",
+      "stars": 10975,
+      "created_at": "2025-03-10",
+      "pushed_at": "2026-12-18",
+      "category": "RLVR/Reasoning",
+      "description": "Agent Reinforcement Trainer: train multi-step agents for real-world tasks using GRPO. Give your agents on-the-job training. Reinforcement learning for Qwen3.6, GPT-OSS, Llama,...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "oumi-ai/oumi",
+      "url": "https://github.com/oumi-ai/oumi",
+      "stars": 9452,
+      "created_at": "2024-05-07",
+      "pushed_at": "2026-12-24",
+      "category": "RLVR/Reasoning",
+      "description": "Easily fine-tune (SFT/RL), evaluate, and deploy Qwen, Gemma, or any open agentic LLM/VLM!",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "om-ai-lab/VLM-R1",
+      "url": "https://github.com/om-ai-lab/VLM-R1",
+      "stars": 6041,
+      "created_at": "2025-02-06",
+      "pushed_at": "2026-07-07",
+      "category": "RLVR/Reasoning",
+      "description": "Solve Visual Understanding with Reinforced VLMs",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "Gen-Verse/OpenClaw-RL",
+      "url": "https://github.com/Gen-Verse/OpenClaw-RL",
+      "stars": 5758,
+      "created_at": "2026-02-26",
+      "pushed_at": "2026-05-23",
+      "category": "RLVR/Reasoning",
+      "description": "OpenClaw-RL: Train any agent simply by talking",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "Kiln-AI/Kiln",
+      "url": "https://github.com/Kiln-AI/Kiln",
+      "stars": 5359,
+      "created_at": "2024-07-23",
+      "pushed_at": "2026-12-24",
+      "category": "RLVR/Reasoning",
+      "description": "Build, Evaluate, and Optimize AI Systems. Includes evals, RAG, agents, fine-tuning, synthetic data generation, dataset management, MCP, and more.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "argilla-io/argilla",
+      "url": "https://github.com/argilla-io/argilla",
+      "stars": 5250,
+      "created_at": "2021-04-28",
+      "pushed_at": "2026-12-21",
+      "category": "RLVR/Reasoning",
+      "description": "Argilla is a collaboration tool for AI engineers and domain experts to build high-quality datasets",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "argilla-io/distilabel",
+      "url": "https://github.com/argilla-io/distilabel",
+      "stars": 3500,
+      "created_at": "2023-10-16",
+      "pushed_at": "2026-12-21",
+      "category": "RLVR/Reasoning",
+      "description": "Distilabel is a framework for synthetic data and AI feedback for engineers who need fast, reliable and scalable pipelines based on verified research papers.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "SkyworkAI/Skywork-R1V",
+      "url": "https://github.com/SkyworkAI/Skywork-R1V",
+      "stars": 3174,
+      "created_at": "2025-03-15",
+      "pushed_at": "2026-07-29",
+      "category": "RLVR/Reasoning",
+      "description": "Skywork-R1V is an advanced multimodal AI model series developed by Skywork AI, specializing in vision-language reasoning.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "whitecircle/halo",
+      "url": "https://github.com/whitecircle/halo",
+      "stars": 2763,
+      "created_at": "2026-08-26",
+      "pushed_at": "2026-12-24",
+      "category": "RLVR/Reasoning",
+      "description": "Halo is an open-source framework built by White Circle for training large language and multimodal models",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "yifan123/flow_grpo",
+      "url": "https://github.com/yifan123/flow_grpo",
+      "stars": 2625,
+      "created_at": "2025-05-08",
+      "pushed_at": "2026-05-07",
+      "category": "RLVR/Reasoning",
+      "description": "[NeurIPS 2025] An official implementation of Flow-GRPO: Training Flow Matching Models via Online RL",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "langfengQ/verl-agent",
+      "url": "https://github.com/langfengQ/verl-agent",
+      "stars": 2491,
+      "created_at": "2025-03-23",
+      "pushed_at": "2026-06-09",
+      "category": "RLVR/Reasoning",
+      "description": "verl-agent is an extension of veRL, designed for training LLM/VLM agents via RL. verl-agent is also the official code for paper \"Group-in-Group Policy Optimization for LLM...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "datawhalechina/agentic-rl-lab",
+      "url": "https://github.com/datawhalechina/agentic-rl-lab",
+      "stars": 1887,
+      "created_at": "2026-07-06",
+      "pushed_at": "2026-12-23",
+      "category": "RLVR/Reasoning",
+      "description": "Reproducing and studying RL algorithms for LLM agents, including GRPO, GSPO, DAPO, OPD, Search-R1, ReTool, ALFWorld and beyond.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "verl-project/verl-omni",
+      "url": "https://github.com/verl-project/verl-omni",
+      "stars": 1848,
+      "created_at": "2026-04-21",
+      "pushed_at": "2026-12-24",
+      "category": "RLVR/Reasoning",
+      "description": "Multimodal RL training framework for diffusion & omni models",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "PKU-Alignment/safe-rlhf",
+      "url": "https://github.com/PKU-Alignment/safe-rlhf",
+      "stars": 1630,
+      "created_at": "2023-05-15",
+      "pushed_at": "2026-12-16",
+      "category": "RLVR/Reasoning",
+      "description": "Safe RLHF: Constrained Value Alignment via Safe Reinforcement Learning from Human Feedback",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "ARahim3/mlx-tune",
+      "url": "https://github.com/ARahim3/mlx-tune",
+      "stars": 1501,
+      "created_at": "2026-01-03",
+      "pushed_at": "2026-06-23",
+      "category": "RLVR/Reasoning",
+      "description": "Fine-tune LLMs on your Mac with Apple Silicon. SFT, DPO, GRPO, Vision, TTS, STT, Embedding, and OCR fine-tuning — natively on MLX. Unsloth-compatible API.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "NVIDIA-NeMo/labs-molt",
+      "url": "https://github.com/NVIDIA-NeMo/labs-molt",
+      "stars": 1442,
+      "created_at": "2026-06-23",
+      "pushed_at": "2026-12-19",
+      "category": "RLVR/Reasoning",
+      "description": "A scalable, agentic-first, and HuggingFace-native RL framework for research (9k lines).",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "xtreme1-io/xtreme1",
+      "url": "https://github.com/xtreme1-io/xtreme1",
+      "stars": 1404,
+      "created_at": "2022-08-08",
+      "pushed_at": "2026-09-29",
+      "category": "RLVR/Reasoning",
+      "description": "Xtreme1 is an all-in-one data labeling and annotation platform for multimodal data training and supports 3D LiDAR point cloud, image, and LLM.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "Tencent-Hunyuan/MixGRPO",
+      "url": "https://github.com/Tencent-Hunyuan/MixGRPO",
+      "stars": 1192,
+      "created_at": "2025-07-29",
+      "pushed_at": "2026-07-01",
+      "category": "RLVR/Reasoning",
+      "description": "[ECCV 2026] MixGRPO: Unlocking Flow-based GRPO Efficiency with Mixed ODE-SDE",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "agentscope-ai/OpenJudge",
+      "url": "https://github.com/agentscope-ai/OpenJudge",
+      "stars": 1170,
+      "created_at": "2025-07-08",
+      "pushed_at": "2026-12-21",
+      "category": "RLVR/Reasoning",
+      "description": "OpenJudge: A Unified Framework for Holistic Evaluation and Quality Rewards",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "china-qijizhifeng/agentic-harness-engineering",
+      "url": "https://github.com/china-qijizhifeng/agentic-harness-engineering",
+      "stars": 1019,
+      "created_at": "2026-04-23",
+      "pushed_at": "2026-10-30",
+      "category": "RLVR/Reasoning",
+      "description": "Official AHE code — Agentic Harness Engineering: observability-driven automatic evolution of coding-agent harnesses (concurrent w/ meta-harness). NexAU-AHE reaches 84.7% ± 2.1...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "deepspeedai/DeepSpeed",
+      "url": "https://github.com/deepspeedai/DeepSpeed",
+      "stars": 43505,
+      "created_at": "2020-01-23",
+      "pushed_at": "2026-12-24",
+      "category": "Frontier Architectures",
+      "description": "DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "NVIDIA/Megatron-LM",
+      "url": "https://github.com/NVIDIA/Megatron-LM",
+      "stars": 18879,
+      "created_at": "2019-03-21",
+      "pushed_at": "2026-12-24",
+      "category": "Frontier Architectures",
+      "description": "Framework for distributed pre-training and post-training of generative AI models.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "BlinkDL/RWKV-LM",
+      "url": "https://github.com/BlinkDL/RWKV-LM",
+      "stars": 14816,
+      "created_at": "2021-08-08",
+      "pushed_at": "2026-12-24",
+      "category": "Frontier Architectures",
+      "description": "RWKV (pronounced RwaKuv) is an RNN with great LLM performance, which can also be directly trained like a GPT transformer (parallelizable). We are at RWKV-7 \"Goose\". So it's...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "BlinkDL/ChatRWKV",
+      "url": "https://github.com/BlinkDL/ChatRWKV",
+      "stars": 9469,
+      "created_at": "2023-01-13",
+      "pushed_at": "2026-07-19",
+      "category": "Frontier Architectures",
+      "description": "ChatRWKV is like ChatGPT but powered by RWKV (100% RNN) language model, and open source.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "josStorer/RWKV-Runner",
+      "url": "https://github.com/josStorer/RWKV-Runner",
+      "stars": 6511,
+      "created_at": "2023-05-05",
+      "pushed_at": "2026-11-02",
+      "category": "Frontier Architectures",
+      "description": "A RWKV management and startup tool, full automation, only 8MB. And provides an interface compatible with the OpenAI API. RWKV is a large language model that is fully open...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "fla-org/flash-linear-attention",
+      "url": "https://github.com/fla-org/flash-linear-attention",
+      "stars": 6175,
+      "created_at": "2023-12-20",
+      "pushed_at": "2026-12-24",
+      "category": "Frontier Architectures",
+      "description": "🚀 Efficient implementations for emerging model architectures",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "google-deepmind/gemma",
+      "url": "https://github.com/google-deepmind/gemma",
+      "stars": 5963,
+      "created_at": "2024-02-20",
+      "pushed_at": "2026-12-24",
+      "category": "Frontier Architectures",
+      "description": "Gemma open-weight LLM library, from Google DeepMind",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "algorithmicsuperintelligence/optillm",
+      "url": "https://github.com/algorithmicsuperintelligence/optillm",
+      "stars": 4370,
+      "created_at": "2024-08-22",
+      "pushed_at": "2026-12-05",
+      "category": "Frontier Architectures",
+      "description": "Optimizing inference proxy for LLMs",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "ZHZisZZ/dllm",
+      "url": "https://github.com/ZHZisZZ/dllm",
+      "stars": 2747,
+      "created_at": "2025-09-14",
+      "pushed_at": "2026-07-17",
+      "category": "Frontier Architectures",
+      "description": "dLLM: Simple Diffusion Language Modeling",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "turboderp-org/exllamav3",
+      "url": "https://github.com/turboderp-org/exllamav3",
+      "stars": 2048,
+      "created_at": "2025-04-06",
+      "pushed_at": "2026-12-24",
+      "category": "Frontier Architectures",
+      "description": "An optimized quantization and inference library for running LLMs locally on modern consumer-class GPUs",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "lucidrains/titans-pytorch",
+      "url": "https://github.com/lucidrains/titans-pytorch",
+      "stars": 2019,
+      "created_at": "2025-01-08",
+      "pushed_at": "2026-12-22",
+      "category": "Frontier Architectures",
+      "description": "Unofficial implementation of Titans, SOTA memory for transformers, in Pytorch",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "Helldez/BigMoeOnEdge",
+      "url": "https://github.com/Helldez/BigMoeOnEdge",
+      "stars": 1720,
+      "created_at": "2026-07-10",
+      "pushed_at": "2026-12-24",
+      "category": "Frontier Architectures",
+      "description": "Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model,...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "peonist-ai/halogen-flash-server",
+      "url": "https://github.com/peonist-ai/halogen-flash-server",
+      "stars": 1681,
+      "created_at": "2026-08-26",
+      "pushed_at": "2026-12-24",
+      "category": "Frontier Architectures",
+      "description": "Local inference that behaves like a frontier API: Qwen3.8-Flash-Next on AMD Strix Halo plus small NPU models, over the OpenAI and Anthropic APIs on one port.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "synchopate/llama-modchip",
+      "url": "https://github.com/synchopate/llama-modchip",
+      "stars": 1501,
+      "created_at": "2026-10-29",
+      "pushed_at": "2026-12-24",
+      "category": "Frontier Architectures",
+      "description": "Zero-GPU CPU and hybrid inference for 26B-763B MoE models (DeepSeek-V4.1 763B in 64 GB RAM, Qwen4, Qwen3.8 176B, Nemotron-30B, Monza-RS v3) with CPU-RAM MoE Cache, SF1Bit, and...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "RustingStudio/RustingStrata",
+      "url": "https://github.com/RustingStudio/RustingStrata",
+      "stars": 1230,
+      "created_at": "2026-10-10",
+      "pushed_at": "2026-12-24",
+      "category": "Frontier Architectures",
+      "description": "Pure-Rust LLM inference engine for GGUF (Qwen, DeepSeek, GLM, Hy4, Flint). Runs models bigger than your VRAM on CUDA and Vulkan, with MTP drafts and an OpenAI/Anthropic server....",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "Betelgeuse-AI/Betelgeuse",
+      "url": "https://github.com/Betelgeuse-AI/Betelgeuse",
+      "stars": 1118,
+      "created_at": "2026-10-31",
+      "pushed_at": "2026-12-24",
+      "category": "Frontier Architectures",
+      "description": "A custom fork for frontier-scale mixture-of-experts inference on an RTX 3060 with 12 GB VRAM, 16 GB system RAM and local NVMe. Betelgeuse keeps dense computation on the GPU and...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "wici-ai/inferssd",
+      "url": "https://github.com/wici-ai/inferssd",
+      "stars": 1077,
+      "created_at": "2026-10-22",
+      "pushed_at": "2026-12-24",
+      "category": "Frontier Architectures",
+      "description": "Run models larger than your RAM or VRAM by streaming MoE experts from SSD. Built on llama.cpp.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "microsoft/Tutel",
+      "url": "https://github.com/microsoft/Tutel",
+      "stars": 1030,
+      "created_at": "2021-08-06",
+      "pushed_at": "2026-11-06",
+      "category": "Frontier Architectures",
+      "description": "Tutel MoE: Optimized Mixture-of-Experts Library, Support GLM/Kimi/Gpt/DeepSeek/Qwen using FP8/NVFP4/MXFP4",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "Robbyant/lingbot-video",
+      "url": "https://github.com/Robbyant/lingbot-video",
+      "stars": 1007,
+      "created_at": "2026-07-08",
+      "pushed_at": "2026-09-17",
+      "category": "Frontier Architectures",
+      "description": "Scaling Mixture-of-Experts Video Pretraining for Embodied Intelligence",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "ARahim3/kaggle-tpu-lab",
+      "url": "https://github.com/ARahim3/kaggle-tpu-lab",
+      "stars": 850,
+      "created_at": "2026-08-31",
+      "pushed_at": "2026-10-06",
+      "category": "Frontier Architectures",
+      "description": "Frontier-class open models on a free Kaggle TPU v5e-8: GLM-5.3-Flash 320B MoE (~165 tok/s, our own JAX engine) and Qwen3.8-27B bf16 (~130 tok/s), 262k context, prefix caching....",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "prabanta-dev/janas",
+      "url": "https://github.com/prabanta-dev/janas",
+      "stars": 812,
+      "created_at": "2026-09-20",
+      "pushed_at": "2026-12-16",
+      "category": "Frontier Architectures",
+      "description": "37 tok/s from Qwen3-Next-80B (48 GB) on a 32 GB laptop, 24 without drafts vs 2.8 for llama.cpp; reading 62 vs 16 tok/s. Faster than llama.cpp on all 13 models compared in...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "QwenLM/FlashQLA",
+      "url": "https://github.com/QwenLM/FlashQLA",
+      "stars": 800,
+      "created_at": "2026-04-24",
+      "pushed_at": "2026-12-24",
+      "category": "Frontier Architectures",
+      "description": "high-performance linear attention kernel library built on TileLang",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "kuleshov-group/mdlm",
+      "url": "https://github.com/kuleshov-group/mdlm",
+      "stars": 729,
+      "created_at": "2024-06-07",
+      "pushed_at": "2026-11-25",
+      "category": "Frontier Architectures",
+      "description": "[NeurIPS 2024] Simple and Effective Masked Diffusion Language Model",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "leonickson1/Swiftlet",
+      "url": "https://github.com/leonickson1/Swiftlet",
+      "stars": 696,
+      "created_at": "2026-08-03",
+      "pushed_at": "2026-12-23",
+      "category": "Frontier Architectures",
+      "description": "Swiftlet is a Swift and Metal runtime that runs large Qwen Mixture-of-Experts models locally on Apple devices by streaming expert weights from storage, enabling 35B and 80B...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "carloslfu/slotstream",
+      "url": "https://github.com/carloslfu/slotstream",
+      "stars": 691,
+      "created_at": "2026-08-28",
+      "pushed_at": "2026-12-21",
+      "category": "Frontier Architectures",
+      "description": "Run a 105 GB AI model on a Mac that can't hold it. Qwen3.8-Flash-Next 4-bit, streamed from SSD on 16–64 GB Apple Silicon Macs. Fully native Swift, MLX and Metal. Offline, no...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "stars": 299769,
+      "created_at": "2026-08-13",
+      "pushed_at": "2026-12-23",
+      "category": "AI Agents",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "stars": 275912,
+      "created_at": "2025-07-22",
+      "pushed_at": "2026-12-24",
+      "category": "AI Agents",
+      "description": "The agent that grows with you",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "stars": 223685,
+      "created_at": "2024-04-15",
+      "pushed_at": "2026-12-24",
+      "category": "AI Agents",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "stars": 210314,
+      "created_at": "2026-03-17",
+      "pushed_at": "2026-12-24",
+      "category": "AI Agents",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "stars": 188712,
+      "created_at": "2023-03-16",
+      "pushed_at": "2026-12-24",
+      "category": "AI Agents",
+      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "langgenius/dify",
+      "url": "https://github.com/langgenius/dify",
+      "stars": 163660,
+      "created_at": "2023-04-12",
+      "pushed_at": "2026-12-24",
+      "category": "AI Agents",
+      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "langchain-ai/langchain",
+      "url": "https://github.com/langchain-ai/langchain",
+      "stars": 151149,
+      "created_at": "2022-10-17",
+      "pushed_at": "2026-12-24",
+      "category": "AI Agents",
+      "description": "The agent engineering platform.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "browser-use/browser-use",
+      "url": "https://github.com/browser-use/browser-use",
+      "stars": 124267,
+      "created_at": "2024-10-31",
+      "pushed_at": "2026-12-21",
+      "category": "AI Agents",
+      "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "paperclipai/paperclip",
+      "url": "https://github.com/paperclipai/paperclip",
+      "stars": 124119,
+      "created_at": "2026-03-02",
+      "pushed_at": "2026-12-24",
+      "category": "AI Agents",
+      "description": "The open-source app everyone uses to manage agents at work",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "thedotmack/claude-mem",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "stars": 124021,
+      "created_at": "2025-08-31",
+      "pushed_at": "2026-12-24",
+      "category": "AI Agents",
+      "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "google-gemini/gemini-cli",
+      "url": "https://github.com/google-gemini/gemini-cli",
+      "stars": 110227,
+      "created_at": "2025-04-17",
+      "pushed_at": "2026-12-24",
+      "category": "AI Agents",
+      "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "cheaper-inference/OmniRoute",
+      "url": "https://github.com/cheaper-inference/OmniRoute",
+      "stars": 96089,
+      "created_at": "2026-02-13",
+      "pushed_at": "2026-12-24",
+      "category": "AI Agents",
+      "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "stars": 95858,
+      "created_at": "2023-12-12",
+      "pushed_at": "2026-12-24",
+      "category": "AI Agents",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "OpenMontageInc/OpenMontage",
+      "url": "https://github.com/OpenMontageInc/OpenMontage",
+      "stars": 90838,
+      "created_at": "2026-03-29",
+      "pushed_at": "2026-12-24",
+      "category": "AI Agents",
+      "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "stars": 86759,
+      "created_at": "2025-05-07",
+      "pushed_at": "2026-12-24",
+      "category": "AI Agents",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "stars": 85114,
+      "created_at": "2025-06-02",
+      "pushed_at": "2026-12-24",
+      "category": "AI Agents",
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory,...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "headroomlabs-ai/headroom",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "stars": 82539,
+      "created_at": "2026-01-07",
+      "pushed_at": "2026-12-24",
+      "category": "AI Agents",
+      "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy,...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "stars": 76217,
+      "created_at": "2025-10-30",
+      "pushed_at": "2026-12-24",
+      "category": "AI Agents",
+      "description": "Hindsight: Agent Memory That Learns",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "Mintplex-Labs/anything-llm",
+      "url": "https://github.com/Mintplex-Labs/anything-llm",
+      "stars": 69574,
+      "created_at": "2023-06-04",
+      "pushed_at": "2026-12-24",
+      "category": "AI Agents",
+      "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "LibreChat-AI/LibreChat",
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "stars": 48564,
+      "created_at": "2023-02-12",
+      "pushed_at": "2026-12-24",
+      "category": "AI Agents",
+      "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "wshobson/agents",
+      "url": "https://github.com/wshobson/agents",
+      "stars": 44086,
+      "created_at": "2025-07-24",
+      "pushed_at": "2026-12-24",
+      "category": "AI Agents",
+      "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "VectifyAI/PageIndex",
+      "url": "https://github.com/VectifyAI/PageIndex",
+      "stars": 41425,
+      "created_at": "2025-04-01",
+      "pushed_at": "2026-12-24",
+      "category": "AI Agents",
+      "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "microsoft/playwright-mcp",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "stars": 41418,
+      "created_at": "2025-03-21",
+      "pushed_at": "2026-12-23",
+      "category": "AI Agents",
+      "description": "Playwright MCP server",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "CopilotKit/CopilotKit",
+      "url": "https://github.com/CopilotKit/CopilotKit",
+      "stars": 39400,
+      "created_at": "2023-06-19",
+      "pushed_at": "2026-12-23",
+      "category": "AI Agents",
+      "description": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more. Makers of the AG-UI Protocol",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "modelcontextprotocol/python-sdk",
+      "url": "https://github.com/modelcontextprotocol/python-sdk",
+      "stars": 25240,
+      "created_at": "2024-09-24",
+      "pushed_at": "2026-12-23",
+      "category": "AI Agents",
+      "description": "The official Python SDK for Model Context Protocol servers and clients",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "ifixai-ai/iFixAi",
+      "url": "https://github.com/ifixai-ai/iFixAi",
+      "stars": 47353,
+      "created_at": "2026-04-27",
+      "pushed_at": "2026-12-24",
+      "category": "Evaluation",
+      "description": "Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial question in the AI Agent Economy. Is the agent doing what is supposed to do?...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "langfuse/langfuse",
+      "url": "https://github.com/langfuse/langfuse",
+      "stars": 39018,
+      "created_at": "2023-05-18",
+      "pushed_at": "2026-12-24",
+      "category": "Evaluation",
+      "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "stars": 30055,
+      "created_at": "2018-06-05",
+      "pushed_at": "2026-12-24",
+      "category": "Evaluation",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "promptfoo/promptfoo",
+      "url": "https://github.com/promptfoo/promptfoo",
+      "stars": 28814,
+      "created_at": "2023-04-28",
+      "pushed_at": "2026-12-24",
+      "category": "Evaluation",
+      "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "comet-ml/opik",
+      "url": "https://github.com/comet-ml/opik",
+      "stars": 23712,
+      "created_at": "2023-05-10",
+      "pushed_at": "2026-12-24",
+      "category": "Evaluation",
+      "description": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "confident-ai/deepeval",
+      "url": "https://github.com/confident-ai/deepeval",
+      "stars": 20462,
+      "created_at": "2023-08-10",
+      "pushed_at": "2026-12-21",
+      "category": "Evaluation",
+      "description": "The LLM Evaluation Framework",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "EleutherAI/lm-evaluation-harness",
+      "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+      "stars": 14740,
+      "created_at": "2020-08-28",
+      "pushed_at": "2026-12-21",
+      "category": "Evaluation",
+      "description": "A framework for few-shot evaluation of language models.",
+      "seeded_from_local_fork": true
+    },
+    {
+      "name": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "stars": 12978,
+      "created_at": "2023-05-10",
+      "pushed_at": "2026-12-22",
+      "category": "Evaluation",
+      "description": "the LLM vulnerability scanner",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "Arize-ai/phoenix",
+      "url": "https://github.com/Arize-ai/phoenix",
+      "stars": 12794,
+      "created_at": "2022-11-09",
+      "pushed_at": "2026-12-24",
+      "category": "Evaluation",
+      "description": "AI Observability & Evaluation",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "Tencent/AI-Infra-Guard",
+      "url": "https://github.com/Tencent/AI-Infra-Guard",
+      "stars": 8063,
+      "created_at": "2024-12-25",
+      "pushed_at": "2026-12-11",
+      "category": "Evaluation",
+      "description": "A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skills Scan, MCP scan, AI Infra scan and LLM jailbreak evaluation.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "open-compass/opencompass",
+      "url": "https://github.com/open-compass/opencompass",
+      "stars": 7718,
+      "created_at": "2023-06-15",
+      "pushed_at": "2026-12-23",
+      "category": "Evaluation",
+      "description": "OpenCompass is an LLM evaluation platform, supporting a wide range of models from OpenAI, Anthropic, Gemini, Qwen, GLM, DeepSeek, etc, across 100+ datasets covering knowledge,...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "jeinlee1991/chinese-llm-benchmark",
+      "url": "https://github.com/jeinlee1991/chinese-llm-benchmark",
+      "stars": 6553,
+      "created_at": "2023-06-04",
+      "pushed_at": "2026-12-15",
+      "category": "Evaluation",
+      "description": "非线智能 NoneLinear - ReLE评测：中文AI大模型能力评测（持续更新）：目前已囊括374个大模型，覆盖chatgpt、gpt-5.4、谷歌gemini-3.1-pro、Claude-4.6、文心ERNIE-X1.1、ERNIE-5.0、qwen3.6-max、qwen3.6-plus、百川、讯飞星火、商汤senseChat等商用模型，...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "Helicone/helicone",
+      "url": "https://github.com/Helicone/helicone",
+      "stars": 6330,
+      "created_at": "2023-01-31",
+      "pushed_at": "2026-12-20",
+      "category": "Evaluation",
+      "description": "🧊 Open source LLM observability platform. One line of code to monitor, evaluate, and experiment. YC W23 🍓",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "Giskard-AI/giskard-oss",
+      "url": "https://github.com/Giskard-AI/giskard-oss",
+      "stars": 6027,
+      "created_at": "2022-03-06",
+      "pushed_at": "2026-12-24",
+      "category": "Evaluation",
+      "description": "🐢 Open-Source Evaluation & Testing library for LLM Agents",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "EvolvingLMMs-Lab/lmms-eval",
+      "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval",
+      "stars": 4539,
+      "created_at": "2024-03-07",
+      "pushed_at": "2026-12-16",
+      "category": "Evaluation",
+      "description": "One-for-All Multimodal Evaluation Toolkit Across Text, Image, Video, and Audio Tasks",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "stars": 4532,
+      "created_at": "2026-04-23",
+      "pushed_at": "2026-12-24",
+      "category": "Evaluation",
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails....",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "truera/trulens",
+      "url": "https://github.com/truera/trulens",
+      "stars": 3734,
+      "created_at": "2020-11-02",
+      "pushed_at": "2026-12-24",
+      "category": "Evaluation",
+      "description": "Evaluation and Tracking for LLM Experiments and AI Agents",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "lmnr-ai/lmnr",
+      "url": "https://github.com/lmnr-ai/lmnr",
+      "stars": 3589,
+      "created_at": "2024-08-29",
+      "pushed_at": "2026-12-24",
+      "category": "Evaluation",
+      "description": "Laminar - open-source observability platform purpose-built for AI agents. YC S24.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "openlit/openlit",
+      "url": "https://github.com/openlit/openlit",
+      "stars": 3181,
+      "created_at": "2024-01-23",
+      "pushed_at": "2026-12-24",
+      "category": "Evaluation",
+      "description": "Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management, cost & GPU monitoring. Self-host free.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "msoedov/agentic_security",
+      "url": "https://github.com/msoedov/agentic_security",
+      "stars": 2097,
+      "created_at": "2024-04-11",
+      "pushed_at": "2026-12-24",
+      "category": "Evaluation",
+      "description": "Agentic LLM Vulnerability Scanner / AI red teaming kit 🧪",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "0sec-labs/0security",
+      "url": "https://github.com/0sec-labs/0security",
+      "stars": 2050,
+      "created_at": "2026-08-19",
+      "pushed_at": "2026-12-24",
+      "category": "Evaluation",
+      "description": "The open-source framework to test, improve and secure code, AI applications and agents.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "NVIDIA-NeMo/Gym",
+      "url": "https://github.com/NVIDIA-NeMo/Gym",
+      "stars": 1450,
+      "created_at": "2025-08-25",
+      "pushed_at": "2026-12-24",
+      "category": "Evaluation",
+      "description": "Evaluate and improve AI agents: run agents on tasks, score every attempt, and use the results to optimize the agent or train the model",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "claw-eval/claw-eval",
+      "url": "https://github.com/claw-eval/claw-eval",
+      "stars": 978,
+      "created_at": "2026-03-11",
+      "pushed_at": "2026-12-24",
+      "category": "Evaluation",
+      "description": "Claw-Eval is an evaluation harness for evaluating LLM as agents. All tasks verified by humans.",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "responsibleai/ASSERT",
+      "url": "https://github.com/responsibleai/ASSERT",
+      "stars": 384,
+      "created_at": "2026-04-30",
+      "pushed_at": "2026-12-24",
+      "category": "Evaluation",
+      "description": "Requirement-driven evaluation harness for AI agents and LLM applications. Generate behavior-specific test cases, run them against any target (hosted models, callable wrappers,...",
+      "seeded_from_local_fork": false
+    },
+    {
+      "name": "OpenBMB/UltraEval-Audio",
+      "url": "https://github.com/OpenBMB/UltraEval-Audio",
+      "stars": 335,
+      "created_at": "2024-11-11",
+      "pushed_at": "2026-12-24",
+      "category": "Evaluation",
+      "description": "Your faithful, impartial partner for audio evaluation — know yourself, know your rivals. 真实评测，知己知彼。A unified benchmark framework for ASR/TTS/Audio Codec/audio LLM evaluation",
+      "seeded_from_local_fork": false
+    }
+  ]
+}
