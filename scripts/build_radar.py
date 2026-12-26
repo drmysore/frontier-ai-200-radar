@@ -38,6 +38,7 @@ TARGET_PER_CATEGORY = 25
 DEFAULT_LOCAL_ROOT = Path("/home/antigravity/drmysore")
 DEFAULT_OWNER = "drmysore"
 REPO_ROOT = Path(__file__).resolve().parent.parent
+DEFAULT_CARRY_FORWARD_PATH = REPO_ROOT / "data" / "radar.json"
 
 SKIP_LOCAL_REPOS: set[str] = {
     "ami-world-models-hub",
@@ -464,13 +465,116 @@ def search_repositories(
     return resp.get("items") or []
 
 
-def build_dataset(local_root: Path, target_per_cat: int) -> tuple[dict, list[str]]:
+def carry_forward_seeded_repos(
+    carry_forward_path: Path,
+    rate_limit_skips: list[str],
+    notes: list[str],
+) -> list[dict]:
+    if not carry_forward_path.is_file():
+        msg = f"Carry-forward file {carry_forward_path} not found; no seeded repos carried forward"
+        print(f"[warn] {msg}", file=sys.stderr, flush=True)
+        notes.append(msg)
+        return []
+
+    try:
+        payload = json.loads(carry_forward_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        msg = f"Failed to read carry-forward file {carry_forward_path}: {exc}"
+        print(f"[warn] {msg}", file=sys.stderr, flush=True)
+        notes.append(msg)
+        return []
+
+    repos = payload.get("repos") if isinstance(payload, dict) else None
+    if not isinstance(repos, list):
+        msg = f"Invalid carry-forward file {carry_forward_path}: missing 'repos' list"
+        print(f"[warn] {msg}", file=sys.stderr, flush=True)
+        notes.append(msg)
+        return []
+
+    carried: list[dict] = []
+    for entry in repos:
+        if not isinstance(entry, dict) or entry.get("seeded_from_local_fork") is not True:
+            continue
+        full_name = entry.get("name") or ""
+        if not isinstance(full_name, str) or "/" not in full_name:
+            continue
+        category = entry.get("category")
+        if category not in CATEGORIES:
+            category = LOCAL_FORK_CATEGORIES.get(full_name) or infer_category(
+                full_name, entry.get("description") or ""
+            )
+
+        fallback_entry = {
+            "name": full_name,
+            "url": entry.get("url") or f"https://github.com/{full_name}",
+            "stars": int(entry.get("stars") or 0),
+            "created_at": (entry.get("created_at") or "")[:10],
+            "pushed_at": (entry.get("pushed_at") or "")[:10],
+            "category": category,
+            "description": clean_description(entry.get("description")),
+            "seeded_from_local_fork": True,
+        }
+
+        endpoint = f"repos/{urllib.parse.quote(full_name, safe='/')}"
+        try:
+            live = run_gh_api(endpoint, rate_limit_skips=rate_limit_skips)
+            if not isinstance(live, dict):
+                raise ValueError("Unexpected non-dict API response")
+            refreshed_name = live.get("full_name") or full_name
+            stars = (
+                int(live["stargazers_count"])
+                if live.get("stargazers_count") is not None
+                else fallback_entry["stars"]
+            )
+            description = (
+                clean_description(live["description"])
+                if "description" in live
+                else fallback_entry["description"]
+            )
+            carried.append(
+                {
+                    "name": refreshed_name,
+                    "url": live.get("html_url") or fallback_entry["url"],
+                    "stars": stars,
+                    "created_at": (live.get("created_at") or fallback_entry["created_at"])[:10],
+                    "pushed_at": (live.get("pushed_at") or fallback_entry["pushed_at"])[:10],
+                    "category": category,
+                    "description": description,
+                    "seeded_from_local_fork": True,
+                }
+            )
+        except Exception as exc:
+            msg = f"Carry-forward refresh failed for {full_name}: {exc}; keeping existing entry"
+            print(f"[warn] {msg}", file=sys.stderr, flush=True)
+            notes.append(msg)
+            carried.append(fallback_entry)
+
+    return carried
+
+
+def build_dataset(
+    local_root: Path,
+    target_per_cat: int,
+    carry_forward_from: Path | None = DEFAULT_CARRY_FORWARD_PATH,
+) -> tuple[dict, list[str]]:
     rate_limit_skips: list[str] = []
     errors: list[str] = []
 
     check_rate_limit()
-    seeded = discover_local_fork_upstreams(local_root, DEFAULT_OWNER, rate_limit_skips)
-    print(f"[seed] Discovered {len(seeded)} active upstream repos from local forks", flush=True)
+    if local_root.is_dir():
+        seeded = discover_local_fork_upstreams(local_root, DEFAULT_OWNER, rate_limit_skips)
+        print(f"[seed] Discovered {len(seeded)} active upstream repos from local forks", flush=True)
+    elif carry_forward_from is not None:
+        print(
+            f"[warn] Local root {local_root} not found; carrying forward seeded repos from {carry_forward_from}",
+            file=sys.stderr,
+        )
+        seeded = carry_forward_seeded_repos(carry_forward_from, rate_limit_skips, errors)
+        print(f"[seed] Carried forward {len(seeded)} seeded repos from {carry_forward_from}", flush=True)
+    else:
+        print(f"[warn] Local root {local_root} not found; skipping fork seeding", file=sys.stderr)
+        seeded = []
+        print("[seed] Discovered 0 active upstream repos from local forks", flush=True)
 
     seen: set[str] = set()
     by_category: dict[str, list[dict]] = {cat: [] for cat in CATEGORIES}
@@ -627,10 +731,15 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Build live Frontier AI 200 Radar")
     parser.add_argument("--local-root", type=Path, default=DEFAULT_LOCAL_ROOT)
     parser.add_argument("--target-per-category", type=int, default=TARGET_PER_CATEGORY)
+    parser.add_argument("--carry-forward-from", type=Path, default=DEFAULT_CARRY_FORWARD_PATH)
     args = parser.parse_args()
 
     t0 = time.monotonic()
-    dataset, notes = build_dataset(args.local_root, args.target_per_category)
+    dataset, notes = build_dataset(
+        args.local_root,
+        args.target_per_category,
+        carry_forward_from=args.carry_forward_from,
+    )
 
     data_dir = REPO_ROOT / "data"
     data_dir.mkdir(parents=True, exist_ok=True)

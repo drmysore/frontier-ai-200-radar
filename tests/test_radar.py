@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import datetime as dt
+import importlib.util
 import json
 import py_compile
 from collections import Counter
@@ -128,3 +129,177 @@ def test_build_script_compiles(tmp_path: Path) -> None:
     out_pyc = tmp_path / "build_radar.pyc"
     compiled = py_compile.compile(str(BUILD_SCRIPT), cfile=str(out_pyc), doraise=True)
     assert compiled is not None
+
+
+def _load_build_radar():
+    spec = importlib.util.spec_from_file_location("build_radar", BUILD_SCRIPT)
+    assert spec is not None and spec.loader is not None
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def test_carry_forward_when_local_root_missing(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    mod = _load_build_radar()
+    carry_path = tmp_path / "radar.json"
+    carry_payload = {
+        "fetched_at": "2026-12-20T00:00:00Z",
+        "total_repos": 3,
+        "categories": mod.CATEGORIES,
+        "repos": [
+            {
+                "name": "example-org/live-seed",
+                "url": "https://github.com/example-org/live-seed",
+                "stars": 100,
+                "created_at": "2025-01-01",
+                "pushed_at": "2026-11-01",
+                "category": "GPU Kernels",
+                "description": "Old description",
+                "seeded_from_local_fork": True,
+            },
+            {
+                "name": "example-org/offline-seed",
+                "url": "https://github.com/example-org/offline-seed",
+                "stars": 250,
+                "created_at": "2025-02-01",
+                "pushed_at": "2026-10-15",
+                "category": "LLM Inference",
+                "description": "Kept on API error",
+                "seeded_from_local_fork": True,
+            },
+            {
+                "name": "example-org/search-only",
+                "url": "https://github.com/example-org/search-only",
+                "stars": 9999,
+                "created_at": "2026-03-01",
+                "pushed_at": "2026-12-01",
+                "category": "LLM Inference",
+                "description": "Should not be carried forward",
+                "seeded_from_local_fork": False,
+            },
+        ],
+    }
+    carry_path.write_text(json.dumps(carry_payload), encoding="utf-8")
+
+    monkeypatch.setattr(mod, "check_rate_limit", lambda: {})
+    monkeypatch.setattr(mod, "wait_for_search_budget", lambda *a, **kw: None)
+    monkeypatch.setattr(mod, "search_repositories", lambda *a, **kw: [])
+    monkeypatch.setattr(mod.time, "sleep", lambda _s: None)
+
+    def fail_discover(*_a, **_kw):
+        raise AssertionError("discover_local_fork_upstreams must not be called when local_root is missing")
+
+    monkeypatch.setattr(mod, "discover_local_fork_upstreams", fail_discover)
+
+    api_calls: list[str] = []
+
+    def fake_gh_api(endpoint: str, **_kw):
+        api_calls.append(endpoint)
+        if endpoint == "repos/example-org/live-seed":
+            return {
+                "full_name": "example-org/live-seed",
+                "html_url": "https://github.com/example-org/live-seed",
+                "stargazers_count": 420,
+                "created_at": "2025-01-01T00:00:00Z",
+                "pushed_at": "2026-12-25T12:00:00Z",
+                "description": "Refreshed live description",
+            }
+        raise RuntimeError("simulated network error")
+
+    monkeypatch.setattr(mod, "run_gh_api", fake_gh_api)
+
+    dataset, notes = mod.build_dataset(
+        tmp_path / "nonexistent-local-root",
+        target_per_cat=2,
+        carry_forward_from=carry_path,
+    )
+    by_name = {repo["name"]: repo for repo in dataset["repos"]}
+
+    assert set(api_calls) == {"repos/example-org/live-seed", "repos/example-org/offline-seed"}
+    assert "example-org/search-only" not in by_name
+
+    live = by_name["example-org/live-seed"]
+    assert live["category"] == "GPU Kernels"
+    assert live["stars"] == 420
+    assert live["pushed_at"] == "2026-12-25"
+    assert live["description"] == "Refreshed live description"
+    assert live["seeded_from_local_fork"] is True
+
+    offline = by_name["example-org/offline-seed"]
+    assert offline["category"] == "LLM Inference"
+    assert offline["stars"] == 250
+    assert offline["pushed_at"] == "2026-10-15"
+    assert offline["description"] == "Kept on API error"
+    assert offline["seeded_from_local_fork"] is True
+
+    assert any("example-org/offline-seed" in note for note in notes)
+
+
+def test_carry_forward_missing_file_is_graceful(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    mod = _load_build_radar()
+    monkeypatch.setattr(mod, "check_rate_limit", lambda: {})
+    monkeypatch.setattr(mod, "wait_for_search_budget", lambda *a, **kw: None)
+    monkeypatch.setattr(mod, "search_repositories", lambda *a, **kw: [])
+    monkeypatch.setattr(mod.time, "sleep", lambda _s: None)
+    monkeypatch.setattr(
+        mod,
+        "run_gh_api",
+        lambda *_a, **_kw: (_ for _ in ()).throw(AssertionError("unexpected gh api call")),
+    )
+
+    missing_carry = tmp_path / "absent.json"
+    dataset, notes = mod.build_dataset(
+        tmp_path / "nonexistent-local-root",
+        target_per_cat=1,
+        carry_forward_from=missing_carry,
+    )
+
+    assert dataset["total_repos"] == 0
+    assert dataset["repos"] == []
+    assert any(str(missing_carry) in note for note in notes)
+
+
+def test_existing_local_root_skips_carry_forward(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    mod = _load_build_radar()
+    local_root = tmp_path / "local_root"
+    local_root.mkdir()
+
+    monkeypatch.setattr(mod, "check_rate_limit", lambda: {})
+    monkeypatch.setattr(mod, "wait_for_search_budget", lambda *a, **kw: None)
+    monkeypatch.setattr(mod, "search_repositories", lambda *a, **kw: [])
+    monkeypatch.setattr(mod.time, "sleep", lambda _s: None)
+
+    def fail_carry(*_a, **_kw):
+        raise AssertionError("carry_forward_seeded_repos must not be called when local_root exists")
+
+    monkeypatch.setattr(mod, "carry_forward_seeded_repos", fail_carry)
+    monkeypatch.setattr(
+        mod,
+        "discover_local_fork_upstreams",
+        lambda *_a, **_kw: [
+            {
+                "name": "example-org/from-local",
+                "url": "https://github.com/example-org/from-local",
+                "stars": 77,
+                "created_at": "2026-01-02",
+                "pushed_at": "2026-12-20",
+                "category": "Evaluation",
+                "description": "Local fork seed",
+                "seeded_from_local_fork": True,
+            }
+        ],
+    )
+
+    dataset, notes = mod.build_dataset(
+        local_root,
+        target_per_cat=1,
+        carry_forward_from=tmp_path / "unused.json",
+    )
+    assert notes == []
+    assert [repo["name"] for repo in dataset["repos"]] == ["example-org/from-local"]
